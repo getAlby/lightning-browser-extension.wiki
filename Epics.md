@@ -27,3 +27,8 @@ issue: https://github.com/bumi/lightning-browser-extension/issues/4
 * Allowance page showing all the configured allowance budget and their current status
 * Details for each website (transaction history, current budget usage, etc.)
 Figma: https://www.figma.com/file/xEPJFGFdc3HD0JS1ax2IpH/Lightning-Browser-Extension?node-id=1%3A22152
+
+
+### LNURL-pay support
+protocol: https://github.com/fiatjaf/lnurl-rfc/blob/master/lnurl-pay.md
+flow: https://xn--57h.bigsun.xyz/lnurl-pay-flow.txt
