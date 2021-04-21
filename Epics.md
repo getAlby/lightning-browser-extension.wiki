@@ -32,3 +32,8 @@ Figma: https://www.figma.com/file/xEPJFGFdc3HD0JS1ax2IpH/Lightning-Browser-Exten
 ### LNURL-pay support
 protocol: https://github.com/fiatjaf/lnurl-rfc/blob/master/lnurl-pay.md
 flow: https://xn--57h.bigsun.xyz/lnurl-pay-flow.txt
+
+
+### E2E Testing
+
+An initial suite of end-to-end test as well as already existing unit tests should be established
