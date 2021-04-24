@@ -1,0 +1,63 @@
+## 2021-04-26
+
+### General
++ Tiny PRs that are easy to review
+	+ Cosmetics always in a seperate PR, otherwise it is hard to see if something changed or if it is unrelated costmetic changes
+	+ If possible: commit messages and PR descriptions describe WHY doing the change?
++ Design: we need mockups for functionality before implementation and agree on the features and processes
+
+### Roadmap
++ UI implementation in order to show functionality and make it easier for people and developers to use
+	+ Welcome/Onboarding screens as proposed by Johns
+	+ Popup
+	+ Prompts (payment/enable)
+	+ Options for configurations
++ Allowances
++ LNURL-pay
++ LNURL-auth
+
+
+### Experiments
++ Donation metatag (with LNURL-pay)
+
+### WebLN
++ Updating the current spec and doing a RFC
+
+
+### Native Companion Apps For Extensions
+* What are they?
+* How do they work?
+* Why could they be helpful for us?
+
+### PR #54
+#### Messaging
++ I find the messaging pretty confusing and we quickly spread functionality accross the app
++ Messaging has limitations:
+	+ Every message handler receives EVERY message always
+	+ Added message handlers will stay around and will receive all future messages
+	+ Security considerations when communicating with the inpage/content script
+ 
+###### Current Setup
+
+##### Communication between the website and the Content Script
+* https://developer.mozilla.org/en-US/docs/Mozilla/Add-ons/WebExtensions/Content_scripts#communicating_with_the_web_page
+
+##### Communication between Content Script and Background Script
+* https://developer.mozilla.org/en-US/docs/Mozilla/Add-ons/WebExtensions/Content_scripts#communicating_with_background_scripts
+
+
+##### Questions?
+###### Should we use Redux?
++ seems to provide a standardized way? 
++ we don't need custom messaging
++ clear architecture, used by others 
++ joule uses it, too.
++ learning curve is quite steep it seems
+
+
+#### Encryption 
++ What should be encrypted? 
++ What should not be encrypted?
++ Having everything encrypted limits the functionality of the the extension because the user will always have to unlock the extension first.
++ Shuld the extension get locked after a certrain period of time automatically? (=> problem that functionality does not work if everything is encrypted)
++ 
