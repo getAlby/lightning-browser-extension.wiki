@@ -5,6 +5,9 @@
 	+ Cosmetics always in a seperate PR, otherwise it is hard to see if something changed or if it is unrelated costmetic changes
 	+ If possible: commit messages and PR descriptions describe WHY doing the change?
 + Design: we need mockups for functionality before implementation and agree on the features and processes
++ Discussion about the Core Design Goals
+	+ Who is it for (short-term? mid-term?)
+	+ What should it do? / What's the pitch?
 
 ### Roadmap
 + UI implementation in order to show functionality and make it easier for people and developers to use
