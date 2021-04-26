@@ -18,6 +18,7 @@
 + Allowances
 + LNURL-pay
 + LNURL-auth
++ Testsuite
 
 
 ### Experiments
