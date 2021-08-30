@@ -1,9 +1,9 @@
 ## 2021-08-30
-* GitHub Issue 
+* [GitHub Issue](https://github.com/BitcoinDesign/Meta/issues/137)
 * [Meeting notes](https://docs.google.com/document/d/1pzdoJ8V5M37Xu85CPkdaPEgfWYdL5BeisVE0-dzR0oY/edit#)
 
 ## 2021-08-23
-* [GitHub Issue](https://github.com/BitcoinDesign/Meta/issues/138)
+* [GitHub Issue](https://github.com/BitcoinDesign/Meta/issues/136)
 * [Meeting notes](https://docs.google.com/document/d/1pzdoJ8V5M37Xu85CPkdaPEgfWYdL5BeisVE0-dzR0oY/edit#)
 
 ## 2021-08-16
