@@ -1,42 +1,46 @@
+## 2021-10-25
+* [GitHub Issue](https://github.com/BitcoinDesign/Meta/issues/180)
+* [Meeting notes](https://docs.google.com/document/d/1pzdoJ8V5M37Xu85CPkdaPEgfWYdL5BeisVE0-dzR0oY/edit?usp=sharing)
+
 ## 2021-10-18
 * [GitHub Issue](https://github.com/BitcoinDesign/Meta/issues/180)
-* [Meeting notes](https://docs.google.com/document/d/1pzdoJ8V5M37Xu85CPkdaPEgfWYdL5BeisVE0-dzR0oY/edit#)
+* [Meeting notes](https://docs.google.com/document/d/1pzdoJ8V5M37Xu85CPkdaPEgfWYdL5BeisVE0-dzR0oY/edit?usp=sharing)
 
 ## 2021-10-11
 * GitHub Issue
-* [Meeting notes](https://docs.google.com/document/d/1pzdoJ8V5M37Xu85CPkdaPEgfWYdL5BeisVE0-dzR0oY/edit#)
+* [Meeting notes](https://docs.google.com/document/d/1pzdoJ8V5M37Xu85CPkdaPEgfWYdL5BeisVE0-dzR0oY/edit?usp=sharing)
 
 ## 2021-10-04
 * [GitHub Issue](https://github.com/BitcoinDesign/Meta/issues/149)
-* [Meeting notes](https://docs.google.com/document/d/1pzdoJ8V5M37Xu85CPkdaPEgfWYdL5BeisVE0-dzR0oY/edit#)
+* [Meeting notes](https://docs.google.com/document/d/1pzdoJ8V5M37Xu85CPkdaPEgfWYdL5BeisVE0-dzR0oY/edit?usp=sharing)
 
 ## 2021-09-27
 * [GitHub Issue](https://github.com/BitcoinDesign/Meta/issues/148)
-* [Meeting notes](https://docs.google.com/document/d/1pzdoJ8V5M37Xu85CPkdaPEgfWYdL5BeisVE0-dzR0oY/edit#)
+* [Meeting notes](https://docs.google.com/document/d/1pzdoJ8V5M37Xu85CPkdaPEgfWYdL5BeisVE0-dzR0oY/edit?usp=sharing)
 
 ## 2021-09-20
 * [GitHub Issue](https://github.com/BitcoinDesign/Meta/issues/147)
-* [Meeting notes](https://docs.google.com/document/d/1pzdoJ8V5M37Xu85CPkdaPEgfWYdL5BeisVE0-dzR0oY/edit#)
+* [Meeting notes](https://docs.google.com/document/d/1pzdoJ8V5M37Xu85CPkdaPEgfWYdL5BeisVE0-dzR0oY/edit?usp=sharing)
 
 ## 2021-09-13
 * [GitHub Issue](https://github.com/BitcoinDesign/Meta/issues/146)
-* [Meeting notes](https://docs.google.com/document/d/1pzdoJ8V5M37Xu85CPkdaPEgfWYdL5BeisVE0-dzR0oY/edit#)
+* [Meeting notes](https://docs.google.com/document/d/1pzdoJ8V5M37Xu85CPkdaPEgfWYdL5BeisVE0-dzR0oY/edit?usp=sharing)
 
 ## 2021-09-06
 * [GitHub Issue](https://github.com/BitcoinDesign/Meta/issues/138)
-* [Meeting notes](https://docs.google.com/document/d/1pzdoJ8V5M37Xu85CPkdaPEgfWYdL5BeisVE0-dzR0oY/edit#)
+* [Meeting notes](https://docs.google.com/document/d/1pzdoJ8V5M37Xu85CPkdaPEgfWYdL5BeisVE0-dzR0oY/edit?usp=sharing)
 
 ## 2021-08-30
 * [GitHub Issue](https://github.com/BitcoinDesign/Meta/issues/137)
-* [Meeting notes](https://docs.google.com/document/d/1pzdoJ8V5M37Xu85CPkdaPEgfWYdL5BeisVE0-dzR0oY/edit#)
+* [Meeting notes](https://docs.google.com/document/d/1pzdoJ8V5M37Xu85CPkdaPEgfWYdL5BeisVE0-dzR0oY/edit?usp=sharing)
 
 ## 2021-08-23
 * [GitHub Issue](https://github.com/BitcoinDesign/Meta/issues/136)
-* [Meeting notes](https://docs.google.com/document/d/1pzdoJ8V5M37Xu85CPkdaPEgfWYdL5BeisVE0-dzR0oY/edit#)
+* [Meeting notes](https://docs.google.com/document/d/1pzdoJ8V5M37Xu85CPkdaPEgfWYdL5BeisVE0-dzR0oY/edit?usp=sharing)
 
 ## 2021-08-16
 * [GitHub Issue](https://github.com/BitcoinDesign/Meta/issues/132)
-* [Meeting notes](https://docs.google.com/document/d/1pzdoJ8V5M37Xu85CPkdaPEgfWYdL5BeisVE0-dzR0oY/edit#)
+* [Meeting notes](https://docs.google.com/document/d/1pzdoJ8V5M37Xu85CPkdaPEgfWYdL5BeisVE0-dzR0oY/edit?usp=sharing)
 
 ## 2021-04-26
 
