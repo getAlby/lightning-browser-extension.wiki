@@ -1,3 +1,23 @@
+## 2021-12-20
+* [GitHub Issue] 
+* [Meeting notes](https://docs.google.com/document/d/1pzdoJ8V5M37Xu85CPkdaPEgfWYdL5BeisVE0-dzR0oY/edit?usp=sharing)
+
+## 2021-12-13
+* [GitHub Issue] 
+* [Meeting notes](https://docs.google.com/document/d/1pzdoJ8V5M37Xu85CPkdaPEgfWYdL5BeisVE0-dzR0oY/edit?usp=sharing)
+
+## 2021-12-06
+* [GitHub Issue] 
+* [Meeting notes](https://docs.google.com/document/d/1pzdoJ8V5M37Xu85CPkdaPEgfWYdL5BeisVE0-dzR0oY/edit?usp=sharing)
+
+## 2021-11-29
+* [GitHub Issue] 
+* [Meeting notes](https://docs.google.com/document/d/1pzdoJ8V5M37Xu85CPkdaPEgfWYdL5BeisVE0-dzR0oY/edit?usp=sharing)
+
+## 2021-11-22
+* [GitHub Issue] 
+* [Meeting notes](https://docs.google.com/document/d/1pzdoJ8V5M37Xu85CPkdaPEgfWYdL5BeisVE0-dzR0oY/edit?usp=sharing)
+
 ## 2021-11-15
 * [GitHub Issue](https://github.com/BitcoinDesign/Meta/issues/189)
 * [Meeting notes](https://docs.google.com/document/d/1pzdoJ8V5M37Xu85CPkdaPEgfWYdL5BeisVE0-dzR0oY/edit?usp=sharing)
