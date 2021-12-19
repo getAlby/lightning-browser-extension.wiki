@@ -28,6 +28,6 @@ password: OqXx0BesfN7WAgmQaL2I
 
 Use the same password as an API key to connect to the Sparko REST API. 
 
-`curl -k https://cln1.regtest.getalby.com/rpc -d '{"method": "getinfo", "params": []}' -H 'X-Access: OqXx0BesfN7WAgmQaL2I'`
+`curl -k https://cln1.regtest.getalby.com/rpc -d '{"method": "getinfo", "params": ["--network regtest"]}' -H 'X-Access: OqXx0BesfN7WAgmQaL2I'`
 
 
