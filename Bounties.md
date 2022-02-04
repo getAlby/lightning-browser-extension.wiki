@@ -6,7 +6,7 @@ If you want to:
 * propose a new bounty
 please reach out to extension@getalby.com or join our [Community Slack Channel](https://bitcoindesign.slack.com/archives/C02591ADXM2).
 
-Currently active bounties
+**Currently active bounties**
 * [Create a web monetization plugin for peer-tube](https://github.com/getAlby/lightning-browser-extension/wiki/_new#create-a-web-monetization-plugin-for-peer-tube)
 * tbd. 
 
