@@ -17,7 +17,7 @@ Payout: x sats.
 
 **Bounty patrons**: [Einundzwanzig Community](https://einundzwanzig.space/) (x sats).
 
-Please feel free to open issues and communicate with us to figure our the right architecture.
+Please feel free to open issues and communicate with us to figure out the right architecture.
 
 
 
