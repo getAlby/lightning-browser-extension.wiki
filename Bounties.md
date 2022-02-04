@@ -1,10 +1,10 @@
 # Active Bounties 🛠 💰
-Alby is offering bounties for the tasks listed below. Relevant PRs must be reviewed and merged before developers can claim the listed bounty. 
+Alby is offering bounties for the challenges listed below. Relevant PRs must be reviewed and merged before developers can claim the listed bounty. 
 If you want to:
 * start working on a bounty 
 * ask about the status of a bounty
 * propose a new bounty
-please reach out to extension@getalby.com or join our [Community Slack Channel](https://bitcoindesign.slack.com/archives/C02591ADXM2).
+please reach out to extension@getalby.com or join our [Community Slack Channel](https://bitcoindesign.slack.com/archives/C02591ADXM2) and propose your ideas.
 
 **Currently active bounties**
 * [Create a web monetization plugin for peer-tube](https://github.com/getAlby/lightning-browser-extension/wiki/_new#create-a-web-monetization-plugin-for-peer-tube)
