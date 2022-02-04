@@ -1,21 +1,23 @@
+Going forward community calls happen every Monday at 2pm UTC. 
+* [Meeting notes](https://docs.google.com/document/d/1pzdoJ8V5M37Xu85CPkdaPEgfWYdL5BeisVE0-dzR0oY/edit?usp=sharing)
+* Dial in [here](https://meet.fulmo.org/AlbyCommunityCall)
+
+## 2021-12-27
+* [Meeting notes](https://docs.google.com/document/d/1pzdoJ8V5M37Xu85CPkdaPEgfWYdL5BeisVE0-dzR0oY/edit?usp=sharing)
+
 ## 2021-12-20
-* [GitHub Issue] 
 * [Meeting notes](https://docs.google.com/document/d/1pzdoJ8V5M37Xu85CPkdaPEgfWYdL5BeisVE0-dzR0oY/edit?usp=sharing)
 
 ## 2021-12-13
-* [GitHub Issue] 
 * [Meeting notes](https://docs.google.com/document/d/1pzdoJ8V5M37Xu85CPkdaPEgfWYdL5BeisVE0-dzR0oY/edit?usp=sharing)
 
 ## 2021-12-06
-* [GitHub Issue] 
 * [Meeting notes](https://docs.google.com/document/d/1pzdoJ8V5M37Xu85CPkdaPEgfWYdL5BeisVE0-dzR0oY/edit?usp=sharing)
 
 ## 2021-11-29
-* [GitHub Issue] 
 * [Meeting notes](https://docs.google.com/document/d/1pzdoJ8V5M37Xu85CPkdaPEgfWYdL5BeisVE0-dzR0oY/edit?usp=sharing)
 
 ## 2021-11-22
-* [GitHub Issue] 
 * [Meeting notes](https://docs.google.com/document/d/1pzdoJ8V5M37Xu85CPkdaPEgfWYdL5BeisVE0-dzR0oY/edit?usp=sharing)
 
 ## 2021-11-15
