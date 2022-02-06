@@ -1,6 +1,6 @@
 ## LND Regtest accounts
 
-Connect Alby to LND-2 and you can use the regtest publisher on [website.regtest.getalby.com](https://website.regtest.getalby.com/) to test payments (reload the page to get a new invoice).
+Connect Alby to LND-2 and you can use the regtest publisher on [publisher.regtest.getalby.com](https://publisher.regtest.getalby.com/) to test payments (reload the page to get a new invoice).
 
 
 ### LND-1
