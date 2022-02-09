@@ -28,7 +28,7 @@ Payout: 150k sat.
 
 Description: Alby currently is hyperbitcoinized and only displays amounts in Satoshis. For the user that are not yet hyper-bitcoinized we should provide an option to convert the Satoshi amount to fiat amounts. The user should be able to configure the preferred currency and all amounts should be additionally converted to fiat.
 
-Issue: [#43](https://github.com/getAlby/lightning-browser-extension/issues/43)
+Issue: [#597](https://github.com/getAlby/lightning-browser-extension/issues/597)
 
 Payout: 150k sat.
 
