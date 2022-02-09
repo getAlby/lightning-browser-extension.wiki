@@ -9,6 +9,7 @@ please reach out to hello@getalby.com or join our [Community Slack Channel](http
 
 **Currently active bounties**
 * [Create a lightning monetization plugin for peer-tube](#create-a-lightning-monetization-plugin-for-peer-tube)
+* [Add support to display amounts in fiat currencies](#add-support-to-display-amounts-in-fiat-currencies)
 * [Add tipping support on Mastodon instances](#add-tipping-support-for-mastodon-instances)
 * [Add tipping support for Reddit profiles](#add-tipping-support-for-reddit-profiles)
 * [Add support to parse lndconnect strings](#add-support-to-parse-lndconnect-strings)
@@ -17,6 +18,17 @@ please reach out to hello@getalby.com or join our [Community Slack Channel](http
 ## Create a lightning monetization plugin for peer-tube
 
 Description: PeerTube is a free and open-source, decentralized, federated video platform. For example [BitcoinTV](https://bitcointv.com/) uses peer-tube to provide their great service. Alby already supports tipping to Lightning Addresses on Twitter, YouTube and BitcoinTV. But a native integration of Lightning payments into peer-tube instances would allow much more functionalities for visitors and creators. You can think of a Wordpress widget for accepting Lightning payments but for video platforms running on peer-tube.
+
+Payout: 150k sats.
+
+**Bounty patrons**: [Einundzwanzig Community](https://einundzwanzig.space/) (150k sats).
+
+
+## Add support to display amounts in fiat currencies
+
+Description: Alby currently is hyperbitcoinized and only displays amounts in Satoshis. For the user that are not yet hyper-bitcoinized we should provide an option to convert the Satoshi amount to fiat amounts. The user should be able to configure the preferred currency and all amounts should be additionally converted to fiat.
+
+Issue: [#43](https://github.com/getAlby/lightning-browser-extension/issues/43)
 
 Payout: 150k sats.
 
