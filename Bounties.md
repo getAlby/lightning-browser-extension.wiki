@@ -8,13 +8,13 @@ If you want to:
 please reach out to hello@getalby.com or join our [Community Slack Channel](https://bitcoindesign.slack.com/archives/C02591ADXM2) and let us know your ideas.
 
 **Currently active bounties**
-* [Create a web monetization plugin for peer-tube](#create-a-web-monetization-plugin-for-peer-tube)
+* [Create a lightning monetization plugin for peer-tube](#create-a-lightning-monetization-plugin-for-peer-tube)
 * [Add tipping support on Mastodon instances](#add-tipping-support-for-mastodon-instances)
 * [Add tipping support for Reddit profiles](#add-tipping-support-for-reddit-profiles)
 * [Add support to parse lndconnect strings](#add-support-to-parse-lndconnect-strings)
 
 
-## Create a web monetization plugin for peer-tube
+## Create a lightning monetization plugin for peer-tube
 
 Description: PeerTube is a free and open-source, decentralized, federated video platform. For example [BitcoinTV](https://bitcointv.com/) uses peer-tube to provide their great service. Alby already supports tipping to Lightning Addresses on Twitter, YouTube and BitcoinTV. But a native integration of Lightning payments into peer-tube instances would allow much more functionalities for visitors and creators. You can think of a Wordpress widget for accepting Lightning payments but for video platforms running on peer-tube.
 
