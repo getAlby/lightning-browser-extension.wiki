@@ -9,6 +9,7 @@ please reach out to hello@getalby.com or join our [Community Slack Channel](http
 
 **Currently active bounties**
 * [Create a web monetization plugin for peer-tube](https://github.com/getAlby/lightning-browser-extension/wiki/_new#create-a-web-monetization-plugin-for-peer-tube)
+* [Tipping support on Mastodon instances](#add-tipping-support-for-mastodon-instances)
 * tbd. 
 
 
@@ -20,8 +21,14 @@ Payout: x sats.
 
 **Bounty patrons**: [Einundzwanzig Community](https://einundzwanzig.space/) (x sats).
 
-Please feel free to open issues and communicate with us to figure out the right architecture.
+## Add tipping support for Mastodon instances
 
+Description: Mastodon is a free and open sources, federated microblogging service similar to Twitter. There are active Bitcoin related instances, for example: [bitcoinhackers.org](https://bitcoinhackers.org/)
+Similar to the [tipping feature on Twitter](https://github.com/getAlby/lightning-browser-extension/blob/master/src/extension/content-script/batteries/Twitter.ts) Alby should support tipping of profiles on Mastodon instances. 
+
+Issue: #[476](https://github.com/getAlby/lightning-browser-extension/issues/476)
+
+Payout: 25k sat
 
 
 # Contribute to Alby's bounty programm
