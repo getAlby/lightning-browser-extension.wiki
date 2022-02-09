@@ -68,6 +68,6 @@ Payout: 25k sat
 
 # Contribute to Alby's bounty programm
 
-**If you want to support Alby's bounty program, please donate here.**
+**If you want to support Alby's bounty program, please [donate here](https://getalby.com/bounties).**
 
 We would appreciate your contribution a lot 🙏
