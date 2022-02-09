@@ -9,9 +9,9 @@ please reach out to hello@getalby.com or join our [Community Slack Channel](http
 
 **Currently active bounties**
 * [Create a web monetization plugin for peer-tube](#create-a-web-monetization-plugin-for-peer-tube)
-* [Tipping support on Mastodon instances](#add-tipping-support-for-mastodon-instances)
-* [Add support to parse lndconnect strings](#add-support-to-parse-lndconnect-strings)
+* [Add tipping support on Mastodon instances](#add-tipping-support-for-mastodon-instances)
 * [Add tipping support for Reddit profiles](#add-tipping-support-for-reddit-profiles)
+* [Add support to parse lndconnect strings](#add-support-to-parse-lndconnect-strings)
 
 
 ## Create a web monetization plugin for peer-tube
