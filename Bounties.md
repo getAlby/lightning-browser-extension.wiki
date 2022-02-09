@@ -8,8 +8,9 @@ If you want to:
 please reach out to hello@getalby.com or join our [Community Slack Channel](https://bitcoindesign.slack.com/archives/C02591ADXM2) and let us know your ideas.
 
 **Currently active bounties**
-* [Create a web monetization plugin for peer-tube](https://github.com/getAlby/lightning-browser-extension/wiki/_new#create-a-web-monetization-plugin-for-peer-tube)
+* [Create a web monetization plugin for peer-tube](#create-a-web-monetization-plugin-for-peer-tube)
 * [Tipping support on Mastodon instances](#add-tipping-support-for-mastodon-instances)
+* [Add support to parse lndconnect strings](#add-support-to-parse-lndconnect-strings)
 * tbd. 
 
 
@@ -29,6 +30,20 @@ Similar to the [tipping feature on Twitter](https://github.com/getAlby/lightning
 Issue: #[476](https://github.com/getAlby/lightning-browser-extension/issues/476)
 
 Payout: 25k sat
+
+**Bounty patrons**: [Einundzwanzig Community](https://einundzwanzig.space/) (25k sats).
+
+
+## Add support to parse lndconnect strings
+
+Description: [lndconnect](https://github.com/LN-Zap/lndconnect) describes a URL that contains all need information to connect to an lnd node. 
+Alby should support loading the LND connection details from a lndconnect string. This makes adding LND connections from nodes like umbrel or raspiblitz easier. 
+
+Issue: #[261](https://github.com/getAlby/lightning-browser-extension/issues/261) 
+
+Payout: 25k sat
+
+**Bounty patrons**: [Einundzwanzig Community](https://einundzwanzig.space/) (25k sats).
 
 
 # Contribute to Alby's bounty programm
