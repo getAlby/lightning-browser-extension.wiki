@@ -18,9 +18,9 @@ please reach out to hello@getalby.com or join our [Community Slack Channel](http
 
 Description: PeerTube is a free and open-source, decentralized, federated video platform. For example [BitcoinTV](https://bitcointv.com/) uses peer-tube to provide their great service. Alby already supports tipping to Lightning Addresses on Twitter, YouTube and BitcoinTV. But a native integration of Lightning payments into peer-tube instances would allow much more functionalities for visitors and creators. You can think of a Wordpress widget for accepting Lightning payments but for video platforms running on peer-tube.
 
-Payout: x sats.
+Payout: 100k sats.
 
-**Bounty patrons**: [Einundzwanzig Community](https://einundzwanzig.space/) (x sats).
+**Bounty patrons**: [Einundzwanzig Community](https://einundzwanzig.space/) (100k sats).
 
 ## Add tipping support for Mastodon instances
 
