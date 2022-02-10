@@ -19,9 +19,9 @@ please reach out to hello@getalby.com or join our [Community Slack Channel](http
 
 Description: PeerTube is a free and open-source, decentralized, federated video platform. For example [BitcoinTV](https://bitcointv.com/) uses peer-tube to provide their great service. Alby already supports tipping to Lightning Addresses on Twitter, YouTube and BitcoinTV. But a native integration of Lightning payments into peer-tube instances would allow much more functionalities for visitors and creators. You can think of a Wordpress widget for accepting Lightning payments but for video platforms running on peer-tube.
 
-Payout: 150k sat
+Payout: 250k sat
 
-**Bounty patrons**: [Einundzwanzig Community](https://einundzwanzig.space/) (150k sat).
+**Bounty patrons**: [Einundzwanzig Community](https://einundzwanzig.space/) (250k sat).
 
 
 ## Add support to display amounts in fiat currencies
@@ -30,9 +30,9 @@ Description: Alby currently is hyperbitcoinized and only displays amounts in Sat
 
 Issue: [#597](https://github.com/getAlby/lightning-browser-extension/issues/597)
 
-Payout: 150k sat
+Payout: 250k sat
 
-**Bounty patrons**: [Einundzwanzig Community](https://einundzwanzig.space/) (150k sat).
+**Bounty patrons**: [Einundzwanzig Community](https://einundzwanzig.space/) (250k sat).
 
 ## Add tipping support for Reddit profiles
 
@@ -40,9 +40,9 @@ Description: Similar to the [tipping feature on Twitter](https://github.com/getA
 
 Issue: #[596](https://github.com/getAlby/lightning-browser-extension/issues/596)
 
-Payout: 25k sat
+Payout: 40k sat
 
-**Bounty patrons**: [Einundzwanzig Community](https://einundzwanzig.space/) (25k sat).
+**Bounty patrons**: [Einundzwanzig Community](https://einundzwanzig.space/) (40k sat).
 
 ## Add tipping support for Mastodon instances
 
@@ -51,9 +51,9 @@ Similar to the [tipping feature on Twitter](https://github.com/getAlby/lightning
 
 Issue: #[476](https://github.com/getAlby/lightning-browser-extension/issues/476)
 
-Payout: 25k sat
+Payout: 40k sat
 
-**Bounty patrons**: [Einundzwanzig Community](https://einundzwanzig.space/) (25k sat).
+**Bounty patrons**: [Einundzwanzig Community](https://einundzwanzig.space/) (40k sat).
 
 
 ## Add support to parse lndconnect strings
