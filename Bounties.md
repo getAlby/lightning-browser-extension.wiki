@@ -68,7 +68,7 @@ Payout: 25k sat
 **Bounty patrons**: [Einundzwanzig Community](https://einundzwanzig.space/) (25k sat).
 
 
-# Contribute to Alby's bounty programm
+# Contribute to Alby's bounty program
 
 **If you want to support Alby's bounty program, please [donate here](https://getalby.com/bounties).**
 
