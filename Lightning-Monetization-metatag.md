@@ -1,7 +1,7 @@
 # Lightning Meta-tag
 
 The lightning meta tag gives websites a way to receive direct payments from their visitors.
-It allows websites to describe how and where it would like to receive payments from the visitors.
+It allows websites to describe how and where it would like to receive payments.
 Utilizing the open lightning network protocol payments can be sent in real-time from the visitor to the creator without the need for a third-party.
 
 The goals is to bring the #value4value ideas to the web and make value4value transactions possible on any website.
