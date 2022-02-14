@@ -13,7 +13,7 @@ please reach out to hello@getalby.com or join our [Community Slack Channel](http
 * [Add tipping support on Mastodon instances](#add-tipping-support-for-mastodon-instances)
 * [Add tipping support for Reddit profiles](#add-tipping-support-for-reddit-profiles)
 * [Add support to parse lndconnect strings](#add-support-to-parse-lndconnect-strings)
-* [Guides and Video guides]
+* [Guides and Video guides](#guides-and-video-guides)
 
 
 ## Create a lightning monetization plugin for peer-tube
