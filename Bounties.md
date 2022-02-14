@@ -78,9 +78,9 @@ Description: Our goal should be to make it as easy as possible for new users to 
 This bounty is for any guide contributions of any form. This can be for example written or as a video.
 Here are a few ideas: How to connect Alby to your LND node? How to use your BlueWallet lightning account with Alby? What are website budgets and how to use it?
 
-Payout: 50k sat 
+Payout: 40k sat 
 
-**Bounty patrons**: [Einundzwanzig Community](https://einundzwanzig.space/) (150k sat).
+**Bounty patrons**: [Einundzwanzig Community](https://einundzwanzig.space/) (160k sat).
 
 
 # Contribute to Alby's bounty program
