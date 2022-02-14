@@ -1,11 +1,14 @@
 # Active Bounties 🛠 💰
-Alby is offering bounties for the challenges listed below. Relevant PRs must be reviewed and merged before developers can claim the listed bounty. 
+Alby is offering bounties for the challenges listed below. We have bounties for coding and non-coding related topics.
+Relevant contributions will be reviewed and accepted by active contributors. 
+
 If you want to:
 * start working on a bounty 
 * ask about the status of a bounty
 * propose a new bounty
+* or if you need help
 
-please reach out to hello@getalby.com or join our [Community Slack Channel](https://bitcoindesign.slack.com/archives/C02591ADXM2) and let us know your ideas.
+please reach out to hello@getalby.com or join our [Community Slack Channel](https://bitcoindesign.slack.com/archives/C02591ADXM2) and let us know.
 
 **Currently active bounties**
 * [Create a lightning monetization plugin for peer-tube](#create-a-lightning-monetization-plugin-for-peer-tube)
