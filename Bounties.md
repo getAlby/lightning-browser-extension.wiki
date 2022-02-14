@@ -13,6 +13,7 @@ please reach out to hello@getalby.com or join our [Community Slack Channel](http
 * [Add tipping support on Mastodon instances](#add-tipping-support-for-mastodon-instances)
 * [Add tipping support for Reddit profiles](#add-tipping-support-for-reddit-profiles)
 * [Add support to parse lndconnect strings](#add-support-to-parse-lndconnect-strings)
+* [Guides and Video guides]
 
 
 ## Create a lightning monetization plugin for peer-tube
@@ -66,6 +67,17 @@ Issue: #[261](https://github.com/getAlby/lightning-browser-extension/issues/261)
 Payout: 25k sat
 
 **Bounty patrons**: [Einundzwanzig Community](https://einundzwanzig.space/) (25k sat).
+
+
+## Guides and video guides
+
+Description: Our goal should be to make it as easy as possible for new users to get onboarded and learn how to setup and use Alby. For this Alby needs better user guides. 
+This bounty is for any guide contributions of any form. This can be for example written or as a video.
+Here are a few ideas: How to connect Alby to your LND node? How to use your BlueWallet lightning account with Alby? What are website budgets and how to use it?
+
+Payout: 50k sat 
+
+**Bounty patrons**: [Einundzwanzig Community](https://einundzwanzig.space/) (150k sat).
 
 
 # Contribute to Alby's bounty program
