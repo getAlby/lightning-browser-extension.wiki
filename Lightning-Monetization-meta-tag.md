@@ -1,8 +1,8 @@
-# Lightning Meta-tag
+# Lightning Meta Tag
 
-The lightning meta tag gives websites a way to receive direct payments from their visitors.
-It allows websites to describe how and where it would like to receive payments.
-Utilizing the open lightning network protocol payments can be sent in real-time from the visitor to the creator without the need for a third-party.
+The Lightning meta tag gives websites a way to receive direct payments from their visitors.
+It allows websites to describe how and where they would like to receive payments.
+Utilizing the open Lightning Network protocol payments can be sent in real-time from the visitor to the creator without the need for a third-party.
 
 The goals is to bring the #value4value ideas to the web and make value4value transactions possible on any website.
 
@@ -11,14 +11,14 @@ The goals is to bring the #value4value ideas to the web and make value4value tra
 
 The value for value system is a way for content creators to receive direct payments from consumers. Consumers can reward creators by sending payments based on their perceived value of the content. The concept originated from the podcasting world but can be applied to any digital content.
 
-Thanks to the open nature of the lightning network protocol value can be transferred directly from the consumer to the creator without the need to agree on a third-party.
+Thanks to the open nature of the Lightning Network protocol value can be transferred directly from the consumer to the creator without the need to rely on a third-party.
 
 
 ## Specification
 
-Websites can specify one or more lightning meta-tags.
+Websites can specify one or more Lightning meta tags.
 
-### Meta-tag format
+### Meta tag format
 
 The metadata `name` attribute must be set to `lightning`.
 
