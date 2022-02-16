@@ -15,6 +15,7 @@ please reach out to hello@getalby.com or join our [Community Slack Channel](http
 * [Add support to display amounts in fiat currencies](#add-support-to-display-amounts-in-fiat-currencies)
 * [Add tipping support on Mastodon instances](#add-tipping-support-for-mastodon-instances)
 * [Add tipping support for Reddit profiles](#add-tipping-support-for-reddit-profiles)
+* [Add tipping support for Medium.com](#add-tipping-support-for-medium-profiles-and-articles)
 * [Add support to parse lndconnect strings](#add-support-to-parse-lndconnect-strings)
 * [Guides and Video guides](#guides-and-video-guides)
 
