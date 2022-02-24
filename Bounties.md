@@ -14,7 +14,6 @@ please reach out to hello@getalby.com or join our [Community Slack Channel](http
 * [Create a lightning monetization plugin for peer-tube](#create-a-lightning-monetization-plugin-for-peer-tube)
 * [Add support to display amounts in fiat currencies](#add-support-to-display-amounts-in-fiat-currencies)
 * [Add tipping support on Mastodon instances](#add-tipping-support-for-mastodon-instances)
-* [Add tipping support for Reddit profiles](#add-tipping-support-for-reddit-profiles)
 * [Add tipping support for Medium.com](#add-tipping-support-for-medium-profiles-and-articles)
 * [Add support to parse lndconnect strings](#add-support-to-parse-lndconnect-strings)
 * [Guides and Video guides](#guides-and-video-guides)
@@ -39,15 +38,6 @@ Payout: 250k sat
 
 **Bounty patrons**: [Einundzwanzig Community](https://einundzwanzig.space/) (250k sat).
 
-## Add tipping support for Reddit profiles
-
-Description: Similar to the [tipping feature on Twitter or Vimeo](https://github.com/getAlby/lightning-browser-extension/blob/master/src/extension/content-script/batteries/VimeoVideo.ts) Alby should support tipping of profiles on Reddit. Alby can extract lightning address details from the user profile (e.g. [/user/derbumi](https://www.reddit.com/user/derbumi)) 
-
-Issue: #[596](https://github.com/getAlby/lightning-browser-extension/issues/596)
-
-Payout: 40k sat
-
-**Bounty patrons**: [Einundzwanzig Community](https://einundzwanzig.space/) (40k sat).
 
 ## Add tipping support for Mastodon instances
 
@@ -97,3 +87,18 @@ Payout: 40k sat
 **If you want to support Alby's bounty program, please [donate here](https://getalby.com/bounties).**
 
 We would appreciate your contribution a lot! 🙏
+
+# Past, claimed bounties
+
+* [Add tipping support for Reddit profiles](#add-tipping-support-for-reddit-profiles)
+
+
+### Add tipping support for Reddit profiles
+
+Description: Similar to the [tipping feature on Twitter or Vimeo](https://github.com/getAlby/lightning-browser-extension/blob/master/src/extension/content-script/batteries/VimeoVideo.ts) Alby should support tipping of profiles on Reddit. Alby can extract lightning address details from the user profile (e.g. [/user/derbumi](https://www.reddit.com/user/derbumi)) 
+
+Issue: #[596](https://github.com/getAlby/lightning-browser-extension/issues/596)
+
+Payout: 40k sat
+
+**Bounty patrons**: [Einundzwanzig Community](https://einundzwanzig.space/) (40k sat).
