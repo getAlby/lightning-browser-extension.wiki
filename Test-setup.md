@@ -6,7 +6,7 @@ Connect Alby to LND-2 and you can use the regtest publisher on [publisher.regtes
 ### LND-1
 Website: [https://website.regtest.getalby.com/](https://website.regtest.getalby.com/) (reload the page to get a new invoice)
 
-**Host:** https://lnd1.regtest.getalby.com
+**Host:** rpc.lnd3.regtest.getalby.com (RPC only)
 
 **Admin Macaroon:** 
 ```
