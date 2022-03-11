@@ -1,5 +1,6 @@
-
 Currently the connectors roughly implement the WebLN spec. This will change in the future as we will need more functionality and response data internally.
+
+Every connector must implement the following methods. You can find the detailed [TypeScript interface here](https://github.com/getAlby/lightning-browser-extension/blob/master/src/extension/background-script/connectors/connector.interface.ts#L84-L94).
 
 ## getInfo
 
