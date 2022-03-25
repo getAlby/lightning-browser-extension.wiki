@@ -1,6 +1,6 @@
 Currently the connectors roughly implement the WebLN spec. This will change in the future as we will need more functionality and response data internally.
 
-Every connector must implement the following methods. You can find the detailed [TypeScript interface here](https://github.com/getAlby/lightning-browser-extension/blob/master/src/extension/background-script/connectors/connector.interface.ts#L84-L94).
+Every connector must implement the following methods. You can find the detailed [TypeScript interface here](https://github.com/getAlby/lightning-browser-extension/blob/master/src/extension/background-script/connectors/connector.interface.ts#L88-L98).
 
 ## getInfo
 
@@ -8,7 +8,6 @@ Every connector must implement the following methods. You can find the detailed 
 none
 
 ### Return
-#### Success
 
 ```
 interface GetInfoResponse = {
@@ -48,7 +47,6 @@ interface SendPaymentParams {
 ```
 
 ### Return
-#### Success
 
 ```
 interface SendPaymentResponse {
@@ -75,20 +73,42 @@ return {
 };
 ```
 
-#### Error
+## keysend
+### Parameters
+```
+interface KeysendArgs {
+  pubkey: string;
+  amount: number;
+  customRecords: Record<string, string>;
+}
+```
+
+### Return
+
 
 ```
-interface ErrorResponse {
-  error: string;
+interface SendPaymentResponse {
+  preimage: string;
+  paymentHash: string;
+  route: Route;
+}
+
+// TODO capitalize Route attributes (total_amt => totalAmt)
+interface Route {
+  total_amt: string;
+  total_fees: number;
 }
 ```
 
 #### Example
-
 ```js
 return {
-  error: data.payment_error
-}
+  data: {
+    preimage: data.payment_preimage,
+    paymentHash: data.payment_hash,
+    route: data.payment_route,
+  },
+};
 ```
 
 ## makeInvoice
