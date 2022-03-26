@@ -37,6 +37,8 @@ https://lnd2.regtest.getalby.com
 ```
 
 ### LND-3
+
+This node only has an RPC interface, you cannot import it in Alby at the moment.
 **Address:**
 ```
 https://rpc.lnd3.regtest.getalby.com
