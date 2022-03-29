@@ -1,0 +1,23 @@
+
+## Introduction
+
+Alby is a general browser extension to bring the Bitcoin Lightning network to the browser. Alby extension provides deep Lightning Network integration for websites (for payments and authentication flows) and allows browsers to interact with the Lightning Network programmatically. The Alby extension implements the WebLN standard as the interface that allows websites to connect to Lightning Network nodes (to request payments, invoices, signatures, login, etc.) and enable seamless UX of web payments and authentications.
+
+Internationalization, also abbreviated as I18n, is a process of abstracting the strings out of the application in form of keyed dictionaries (we use ```.json``` file format) and having their translations in the desired language so that the platform can be represented in multiple languages.
+
+The internationalization and localization of Alby aim at creating a flexible I18n infrastructure in such a way that creating, editing, modifying, and managing translations in Alby can be done an easier way.
+
+## Overview
+
+### I18n library used
+
+We use the [react-i18next](https://react.i18next.com/) library which is shipped with different helper plugins. It is an easy to use and extensible library for translating React-based platforms into multiple languages.
+
+Along with this, we use the integration of a [browser language detector](https://github.com/i18next/i18next-browser-languageDetector) plugin for automated language detection, locale load and locale store throughout the different sessions.
+
+### Translation Directory
+
+All the translations are Placed in ```src/i18n/locales/``` folder using ```.json``` as a translation file format.
+
+We name the JSON file belonging to the particular language by the locale name of the language (eg. en.yml, hi.yml). Locale names are standard acronyms defined for each language according to the [ISO 639-1](https://en.wikipedia.org/wiki/List_of_ISO_639-1_codes) standards. You can visit a curated list of locales along with their language names, [Here](https://gist.github.com/pavanjoshi914/fbd6ce04fe46dddfb6a4248f32391c95)
+
