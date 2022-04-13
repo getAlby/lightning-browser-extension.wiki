@@ -59,13 +59,18 @@ Payout: 250k sat
 
 **Bounty patrons**: anonymous
 
-## Add tipping support for Medium profiles and articles
 
-Description: "[Medium](https://medium.com/) is a place to write, read, and connect". Similar to the [tipping feature on Twitter or Vimeo](https://github.com/getAlby/lightning-browser-extension/blob/master/src/extension/content-script/batteries/VimeoVideo.ts) Alby should support tipping of articles and profiles on [Medium.com](https://medium.com/). Alby can extract lightning address details from the article and author profile
+## Add tipping support for Mastodon instances
+
+Description: Mastodon is a free and open sources, federated microblogging service similar to Twitter. There are active Bitcoin related instances, for example: [bitcoinhackers.org](https://bitcoinhackers.org/)
+Similar to the [tipping feature on Twitter and Vimeo](https://github.com/getAlby/lightning-browser-extension/blob/master/src/extension/content-script/batteries/VimeoVideo.ts) Alby should support tipping of profiles on Mastodon instances. 
+
+Issue: #[476](https://github.com/getAlby/lightning-browser-extension/issues/476)
 
 Payout: 40k sat
 
 **Bounty patrons**: [Einundzwanzig Community](https://einundzwanzig.space/) (40k sat).
+
 
 ## Add support to parse lndconnect strings
 
@@ -113,14 +118,10 @@ Payout: 40k sat
 **Bounty patrons**: [Einundzwanzig Community](https://einundzwanzig.space/) (40k sat).
 
 
-## Add tipping support for Mastodon instances
+## Add tipping support for Medium profiles and articles
 
-Description: Mastodon is a free and open sources, federated microblogging service similar to Twitter. There are active Bitcoin related instances, for example: [bitcoinhackers.org](https://bitcoinhackers.org/)
-Similar to the [tipping feature on Twitter and Vimeo](https://github.com/getAlby/lightning-browser-extension/blob/master/src/extension/content-script/batteries/VimeoVideo.ts) Alby should support tipping of profiles on Mastodon instances. 
-
-Issue: #[476](https://github.com/getAlby/lightning-browser-extension/issues/476)
+Description: "[Medium](https://medium.com/) is a place to write, read, and connect". Similar to the [tipping feature on Twitter or Vimeo](https://github.com/getAlby/lightning-browser-extension/blob/master/src/extension/content-script/batteries/VimeoVideo.ts) Alby should support tipping of articles and profiles on [Medium.com](https://medium.com/). Alby can extract lightning address details from the article and author profile
 
 Payout: 40k sat
 
 **Bounty patrons**: [Einundzwanzig Community](https://einundzwanzig.space/) (40k sat).
-
