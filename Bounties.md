@@ -62,7 +62,7 @@ Payout: 250k sat
 
 ## Linux installer for the Alby companion app
 
-Description: To connect to nodes behind Tor Alby uses a so called [native companion app](https://github.com/getAlby/alby-companion-rs). For Windows(https://github.com/getAlby/alby-installer-windows) and for [MacOS](https://github.com/getAlby/alby-installer-macos) we have installers to copy the executable and configure the browser to use the companion app. This is missing for Linux. 
+Description: To connect to nodes behind Tor Alby uses a so called [native companion app](https://github.com/getAlby/alby-companion-rs). For [Windows](https://github.com/getAlby/alby-installer-windows) and for [MacOS](https://github.com/getAlby/alby-installer-macos) we have installers to copy the executable and configure the browser to use the companion app. This is missing for Linux. 
 This is basically a simple app that copies some files and generates a browser specific JSON file.
 
 Issue: ping us if you're interested in working on this.
