@@ -13,6 +13,7 @@ please reach out to hello@getalby.com or join our [Community Slack Channel](http
 **Currently active bounties**
 * [Create a Bitcoin Lightning monetization plugin for peer-tube](#create-a-lightning-monetization-plugin-for-peer-tube)
 * [Add support to display amounts in fiat currencies](#add-support-to-display-amounts-in-fiat-currencies)
+* [Support keysend payments for tipping options](#support-keysend-payments-tipping-options)
 * [Add tipping support on Mastodon instances](#add-tipping-support-for-mastodon-instances)
 * [Add tipping support for Medium.com](#add-tipping-support-for-medium-profiles-and-articles)
 * [Add support to parse lndconnect strings](#add-support-to-parse-lndconnect-strings)
@@ -48,6 +49,16 @@ Payout: 250k sat
 
 **Bounty patrons**: [Einundzwanzig Community](https://einundzwanzig.space/) (250k sat).
 
+## Support keysend payments for tipping options
+
+Description: Alby allows users to tip creators on various platforms like YouTube, Twitter, BitcoinTV, GitHub, etc. Currently this works by sending sats to a lightning address (LNURL). (see [this example](https://twitter.com/Bumi/status/1514292056591675395))
+Additionally to LNURL we should also support keysend payments. Keysend payments are already supported in Alby so the tipping only has to be adjusted to use the node pubkey additionally to a lightning address/lnurl string. 
+
+Issue: [#792](https://github.com/getAlby/lightning-browser-extension/issues/792) 
+
+Payout: 250k sat
+
+**Bounty patrons**: anonymous
 
 ## Add tipping support for Mastodon instances
 
