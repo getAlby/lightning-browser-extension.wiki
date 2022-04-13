@@ -14,6 +14,7 @@ please reach out to hello@getalby.com or join our [Community Slack Channel](http
 * [Create a Bitcoin Lightning monetization plugin for peer-tube](#create-a-lightning-monetization-plugin-for-peer-tube)
 * [Add support to display amounts in fiat currencies](#add-support-to-display-amounts-in-fiat-currencies)
 * [Support keysend payments for tipping options](#support-keysend-payments-for-tipping-options)
+* [Linux installer for the Alby companion app](#linux-installer-for-the-alby-companion-app)
 * [Add tipping support on Mastodon instances](#add-tipping-support-for-mastodon-instances)
 * [Add support to parse lndconnect strings](#add-support-to-parse-lndconnect-strings)
 * [Guides and Video guides](#guides-and-video-guides)
@@ -59,6 +60,16 @@ Payout: 250k sat
 
 **Bounty patrons**: anonymous
 
+## Linux installer for the Alby companion app
+
+Description: To connect to nodes behind Tor Alby uses a so called [native companion app](https://github.com/getAlby/alby-companion-rs). For Windows(https://github.com/getAlby/alby-installer-windows) and for [MacOS](https://github.com/getAlby/alby-installer-macos) we have installers to copy the executable and configure the browser to use the companion app. This is missing for Linux. 
+This is basically a simple app that copies some files and generates a browser specific JSON file.
+
+Issue: ping us if you're interested in working on this.
+
+Payout: 250k sat
+
+**Bounty patrons**: anonymous
 
 ## Add tipping support for Mastodon instances
 
