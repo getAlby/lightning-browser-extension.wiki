@@ -13,7 +13,7 @@ please reach out to hello@getalby.com or join our [Community Slack Channel](http
 **Currently active bounties**
 * [Create a Bitcoin Lightning monetization plugin for peer-tube](#create-a-lightning-monetization-plugin-for-peer-tube)
 * [Add support to display amounts in fiat currencies](#add-support-to-display-amounts-in-fiat-currencies)
-* [Support keysend payments for tipping options](#support-keysend-payments-tipping-options)
+* [Support keysend payments for tipping options](#support-keysend-payments-for-tipping-options)
 * [Add tipping support on Mastodon instances](#add-tipping-support-for-mastodon-instances)
 * [Add tipping support for Medium.com](#add-tipping-support-for-medium-profiles-and-articles)
 * [Add support to parse lndconnect strings](#add-support-to-parse-lndconnect-strings)
