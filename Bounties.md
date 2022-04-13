@@ -15,7 +15,6 @@ please reach out to hello@getalby.com or join our [Community Slack Channel](http
 * [Add support to display amounts in fiat currencies](#add-support-to-display-amounts-in-fiat-currencies)
 * [Support keysend payments for tipping options](#support-keysend-payments-for-tipping-options)
 * [Add tipping support on Mastodon instances](#add-tipping-support-for-mastodon-instances)
-* [Add tipping support for Medium.com](#add-tipping-support-for-medium-profiles-and-articles)
 * [Add support to parse lndconnect strings](#add-support-to-parse-lndconnect-strings)
 * [Guides and Video guides](#guides-and-video-guides)
 
@@ -24,9 +23,9 @@ please reach out to hello@getalby.com or join our [Community Slack Channel](http
 
 Description: PeerTube is a free and open-source, decentralized, federated video platform. For example [BitcoinTV](https://bitcointv.com/) uses peer-tube to provide their great service. Alby already supports tipping to Lightning Addresses on Twitter, YouTube and BitcoinTV. But a native integration of Lightning payments into peer-tube instances would allow much more functionalities for visitors and creators. You can think of a Wordpress widget for accepting Lightning payments but for video platforms running on peer-tube.
 
-Payout: 250k sat
+Payout: 350k sat
 
-**Bounty patrons**: [Einundzwanzig Community](https://einundzwanzig.space/) (250k sat).
+**Bounty patrons**: [Einundzwanzig Community](https://einundzwanzig.space/) (250k sat) - anonymous (100k sat)
 
 
 ## Add value4value payments to [podcastindex.org](https://podcastindex.org/)
@@ -34,9 +33,9 @@ Payout: 250k sat
 Description: Alby now supports keysend payments and this means we can now support podcast value4value payments. The [podcastindex.org](https://podcastindex.org/) has a nice web app and player to show podcast details and play the episodes. Example page: [Einundzwanzig](https://podcastindex.org/podcast/185230)
 We could add "boost" buttons to allow users to send payments while listening to the episode or simple to send sats to each of the listed recipients. This should be simple [keysend payments](https://github.com/joule-labs/webln/pull/42) to the node keys that the podcastindex already shows.
 
-Payout: 100k sat
+Payout: 200k sat
 
-**Bounty patrons**: [Einundzwanzig Community](https://einundzwanzig.space/) (100k sat).
+**Bounty patrons**: [Einundzwanzig Community](https://einundzwanzig.space/) (100k sat) - anonymous (100k sat)
 
 
 ## Add support to display amounts in fiat currencies
@@ -45,9 +44,9 @@ Description: Alby currently is hyperbitcoinized and only displays amounts in Sat
 
 Issue: [#597](https://github.com/getAlby/lightning-browser-extension/issues/597)
 
-Payout: 250k sat
+Payout: 300k sat
 
-**Bounty patrons**: [Einundzwanzig Community](https://einundzwanzig.space/) (250k sat).
+**Bounty patrons**: [Einundzwanzig Community](https://einundzwanzig.space/) (250k sat) - anonymous (50k sat)
 
 ## Support keysend payments for tipping options
 
@@ -59,18 +58,6 @@ Issue: [#792](https://github.com/getAlby/lightning-browser-extension/issues/792)
 Payout: 250k sat
 
 **Bounty patrons**: anonymous
-
-## Add tipping support for Mastodon instances
-
-Description: Mastodon is a free and open sources, federated microblogging service similar to Twitter. There are active Bitcoin related instances, for example: [bitcoinhackers.org](https://bitcoinhackers.org/)
-Similar to the [tipping feature on Twitter and Vimeo](https://github.com/getAlby/lightning-browser-extension/blob/master/src/extension/content-script/batteries/VimeoVideo.ts) Alby should support tipping of profiles on Mastodon instances. 
-
-Issue: #[476](https://github.com/getAlby/lightning-browser-extension/issues/476)
-
-Payout: 40k sat
-
-**Bounty patrons**: [Einundzwanzig Community](https://einundzwanzig.space/) (40k sat).
-
 
 ## Add tipping support for Medium profiles and articles
 
@@ -112,6 +99,7 @@ We would appreciate your contribution a lot! 🙏
 # Past, claimed bounties
 
 * [Add tipping support for Reddit profiles](#add-tipping-support-for-reddit-profiles)
+* [Add tipping support for Medium.com](#add-tipping-support-for-medium-profiles-and-articles)
 
 
 ### Add tipping support for Reddit profiles
@@ -123,3 +111,16 @@ Issue: #[596](https://github.com/getAlby/lightning-browser-extension/issues/596)
 Payout: 40k sat
 
 **Bounty patrons**: [Einundzwanzig Community](https://einundzwanzig.space/) (40k sat).
+
+
+## Add tipping support for Mastodon instances
+
+Description: Mastodon is a free and open sources, federated microblogging service similar to Twitter. There are active Bitcoin related instances, for example: [bitcoinhackers.org](https://bitcoinhackers.org/)
+Similar to the [tipping feature on Twitter and Vimeo](https://github.com/getAlby/lightning-browser-extension/blob/master/src/extension/content-script/batteries/VimeoVideo.ts) Alby should support tipping of profiles on Mastodon instances. 
+
+Issue: #[476](https://github.com/getAlby/lightning-browser-extension/issues/476)
+
+Payout: 40k sat
+
+**Bounty patrons**: [Einundzwanzig Community](https://einundzwanzig.space/) (40k sat).
+
