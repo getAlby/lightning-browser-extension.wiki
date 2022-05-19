@@ -92,7 +92,7 @@ lndhub://LOGIN:PASSWORD@lndhub.regtest.getalby.com
 
 Run this to create an account
 ```sh
-wget -O - --post-data '' https://lndhub.regtest.getalby.com/create
+curl -X POST https://lndhub.regtest.getalby.com/create
 ```
 Use the response to create the needed URI.  
 I.e. response looks leek this:
