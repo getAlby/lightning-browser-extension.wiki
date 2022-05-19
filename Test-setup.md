@@ -80,4 +80,26 @@ curl -k https://cln1.regtest.getalby.com/rpc -d '{"method": "getinfo", "params":
 ## Eclair-1
 TODO add connection details
 
+## LndHUB
 
+### URI Format
+
+```sh
+lndhub://LOGIN:PASSWORD@lndhub.regtest.getalby.com
+```
+
+### Create a new account and create the URI
+
+Run this to create an account
+```sh
+wget -O - --post-data '' https://lndhub.regtest.getalby.com/create
+```
+Use the response to create the needed URI.  
+I.e. response looks leek this:
+```sh
+{"login":"7xg1FoVTOKmac7fguJfr","password":"yiliJGDwqe0jffjcghK3"}
+```
+URI would be:
+```sh
+lndhub://7xg1FoVTOKmac7fguJfr:7xg1FoVTOKmac7fguJfr@lndhub.regtest.getalby.com
+```
