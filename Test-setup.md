@@ -78,7 +78,16 @@ curl -k https://cln1.regtest.getalby.com/rpc -d '{"method": "getinfo", "params":
 ```
 
 ## Eclair-1
-TODO add connection details
+
+**Address:**
+```
+https://eclair-1.regtest.getalby.com
+```
+
+**password:**
+```
+getalby
+```
 
 ## LndHUB
 
