@@ -4,7 +4,7 @@
 
 What is Open-source Design?
 
-Description of the ✨ Alby Design Process ✨
+What is ✨ Alby Design Process ✨ ?
 
 How to find high priority issues?
 
@@ -27,6 +27,13 @@ How to vote on GH issues?
 We open all our files to the design community. Anyone can copy the latest version of Alby, make design changes, and offer their ideas to the community. Contributors are rewarded according to their impact on Alby products.
 
 -----------
+
+## What is ✨ Alby Design Process ✨ ?
+
+At Alby we are committed to brings Bitcoin payments to the web with in-browser payments and identity, all with your own wallet.
+
+Anyone can join and start contributing to the success of Bitcoin payments global adoption. We use Bitcoin Design principles in our design process. Open Design is at core of our design process. Open design is about global collaboration that balances the free exchange of design information, the independence of individual designers and the collective power of collaboration. If you want to know more about the [open design principles](https://bitcoin.design/guide/getting-started/open-design/), [Bitcoin technology](https://bitcoin.design/guide/getting-started/technology-primer/) and [more](https://bitcoin.design/guide/)
+__________
 
 ## How to find high priority issues?
 
