@@ -17,7 +17,10 @@ Along with this, we use the integration of a [browser language detector](https:/
 
 ### Translation Directory
 
-All the translations are Placed in ```src/i18n/locales/``` folder using ```.json``` as a translation file format.
+All the translations are placed in ```src/i18n/locales/{locale}/```, where `{locale}` is the locale name representation of the language (e.g. `en/` for English, `hi/` for Hindi). Each `{locale}` folder contains two files:
 
-We name the JSON file belonging to the particular language by the locale name of the language (eg. en.yml, hi.yml). Locale names are standard acronyms defined for each language according to the [ISO 639-1](https://en.wikipedia.org/wiki/List_of_ISO_639-1_codes) standards. You can visit a curated list of locales along with their language names, [Here](https://gist.github.com/pavanjoshi914/fbd6ce04fe46dddfb6a4248f32391c95)
+- `translation.json`: Strings that should be treated as unique to where they are used (even if it happens to be a duplicate)
+- `common.json`: Repeated strings used frequently throughout the app
+
+Locale names are standard acronyms defined for each language according to the [ISO 639-1](https://en.wikipedia.org/wiki/List_of_ISO_639-1_codes) standards. You can visit a curated list of locales along with their language names, [Here](https://gist.github.com/pavanjoshi914/fbd6ce04fe46dddfb6a4248f32391c95)
 
