@@ -9,6 +9,10 @@ The internationalization and localization of Alby aim at creating a flexible I18
 
 ## Overview
 
+### Add translations
+
+Alby uses [Weblate](https://weblate.org/en/) to manage translations for different locales. If you'd like to contribute, you can [add translations here](https://hosted.weblate.org/projects/getalby-lightning-browser-extension/getalby-lightning-browser-extension/).
+
 ### I18n library used
 
 We use the [react-i18next](https://react.i18next.com/) library which is shipped with different helper plugins. It is an easy to use and extensible library for translating React-based platforms into multiple languages.
