@@ -42,7 +42,7 @@ https://lnd2.regtest.getalby.com
 
 **Address:**
 ```
-https://rpc.lnd3.regtest.getalby.com
+rpc.lnd3.regtest.getalby.com:443
 ```
 
 **Admin Macaroon:**
