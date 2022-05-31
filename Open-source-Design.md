@@ -24,7 +24,7 @@ How to vote on GH issues?
 
 ## What is Open-source Design?
 
-We open all our files to the design community. Anyone can copy the latest version of Alby, make design changes, and offer their ideas to the community. Contributors are rewarded according to their impact on Alby products.
+We open all of our files to the design community. Anyone can copy the latest version of Alby, make design changes, and suggest ideas to the community. Contributors are rewarded based on their impact on Alby products.
 
 -----------
 
@@ -33,6 +33,11 @@ We open all our files to the design community. Anyone can copy the latest versio
 At Alby we are committed to brings Bitcoin payments to the web with in-browser payments and identity, all with your own wallet.
 
 Anyone can join and start contributing to the success of Bitcoin payments global adoption. We use Bitcoin Design principles in our design process. Open Design is at core of our design process. Open design is about global collaboration that balances the free exchange of design information, the independence of individual designers and the collective power of collaboration. If you want to know more about the [open design principles](https://bitcoin.design/guide/getting-started/open-design/), [Bitcoin technology](https://bitcoin.design/guide/getting-started/technology-primer/) and [more](https://bitcoin.design/guide/)
+
+As a designer you can view our [latest design files in Figma](https://www.figma.com/file/xwGXHxW4FWpV03Tt37atZv/Extension-1.10.0) and find GH issues 
+
+Explorations will be made in the working files, and merged into the main file once consensus is reached.
+
 __________
 
 ## How to find high priority issues?
