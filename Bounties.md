@@ -10,9 +10,11 @@ If you want to:
 
 please reach out to hello@getalby.com or join our [Community Slack Channel](https://bitcoindesign.slack.com/archives/C02591ADXM2) and let us know.
 
-**Currently active bounties**
+Before tackling technically more complex bounties please have a look at [our contribution guidelines](https://github.com/getAlby/lightning-browser-extension#-contributing) and make sure to talk to us first so we can support you.\
+Think about creating a concept first. A concept can help to align before any development is done and _time wasted_.
+
+### Currently active bounties
 * [Create a Bitcoin Lightning monetization plugin for peer-tube](#create-a-lightning-monetization-plugin-for-peer-tube)
-* [Add support to display amounts in fiat currencies](#add-support-to-display-amounts-in-fiat-currencies)
 * [Support keysend payments for tipping options](#support-keysend-payments-for-tipping-options)
 * [Linux installer for the Alby companion app](#linux-installer-for-the-alby-companion-app)
 * [Add tipping support on Mastodon instances](#add-tipping-support-for-mastodon-instances)
@@ -37,17 +39,6 @@ We could add "boost" buttons to allow users to send payments while listening to 
 Payout: 200k sat
 
 **Bounty patrons**: [Einundzwanzig Community](https://einundzwanzig.space/) (100k sat) - anonymous (100k sat)
-
-
-## Add support to display amounts in fiat currencies
-
-Description: Alby currently is hyperbitcoinized and only displays amounts in Satoshis. For the user that are not yet hyper-bitcoinized we should provide an option to convert the Satoshi amount to fiat amounts. The user should be able to configure the preferred currency and all amounts should be additionally converted to fiat.
-
-Issue: [#597](https://github.com/getAlby/lightning-browser-extension/issues/597)
-
-Payout: 300k sat
-
-**Bounty patrons**: [Einundzwanzig Community](https://einundzwanzig.space/) (250k sat) - anonymous (50k sat)
 
 ## Support keysend payments for tipping options
 
@@ -116,7 +107,7 @@ We would appreciate your contribution a lot! 🙏
 
 * [Add tipping support for Reddit profiles](#add-tipping-support-for-reddit-profiles)
 * [Add tipping support for Medium.com](#add-tipping-support-for-medium-profiles-and-articles)
-
+* [Add support to display amounts in fiat currencies](#add-support-to-display-amounts-in-fiat-currencies)
 
 ### Add tipping support for Reddit profiles
 
@@ -129,10 +120,21 @@ Payout: 40k sat
 **Bounty patrons**: [Einundzwanzig Community](https://einundzwanzig.space/) (40k sat).
 
 
-## Add tipping support for Medium profiles and articles
+### Add tipping support for Medium profiles and articles
 
 Description: "[Medium](https://medium.com/) is a place to write, read, and connect". Similar to the [tipping feature on Twitter or Vimeo](https://github.com/getAlby/lightning-browser-extension/blob/master/src/extension/content-script/batteries/VimeoVideo.ts) Alby should support tipping of articles and profiles on [Medium.com](https://medium.com/). Alby can extract lightning address details from the article and author profile
 
 Payout: 40k sat
 
+
 **Bounty patrons**: [Einundzwanzig Community](https://einundzwanzig.space/) (40k sat).
+
+### Add support to display amounts in fiat currencies
+
+Description: Alby currently is hyperbitcoinized and only displays amounts in Satoshis. For the user that are not yet hyper-bitcoinized we should provide an option to convert the Satoshi amount to fiat amounts. The user should be able to configure the preferred currency and all amounts should be additionally converted to fiat.
+
+Issue: [#597](https://github.com/getAlby/lightning-browser-extension/issues/597)
+
+Payout: 300k sat
+
+**Bounty patrons**: [Einundzwanzig Community](https://einundzwanzig.space/) (250k sat) - anonymous (50k sat)
