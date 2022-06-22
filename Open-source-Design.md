@@ -38,6 +38,23 @@ As a designer you can view our [latest design files in Figma](https://www.figma.
 
 Explorations will be made in the working files, and merged into the main file once consensus is reached.
 
+### UX/UI process within the team
+
+> **Note:** Everything is an iteration all the time and can change!
+
+> **Note**
+> This is a note
+
+1. Someone who cares creates meta-board issue
+1. Refinement meeting (with people who should be involved)
+1. Mockup creation
+   - in Figma workboard
+   - or other ways of mockups
+1. Mockup feedback meeting (with people who should be involved)
+1. Design before development in a closed time frame
+1. Break up design into multiple (dev-) issues
+1. Keep loop during all steps (UI/UX/dev/user-feedback)
+
 __________
 
 ## How to find high priority issues?
