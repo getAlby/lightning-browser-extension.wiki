@@ -3,13 +3,9 @@
 **Content:**
 
 * [What is Open-source Design?](#what-is-open-source-design)
-
 * [What is ✨ Alby Design Process ✨?](#what-is--alby-design-process--)
-
 * [How to find high priority issues?](#how-to-find-high-priority-issues)
-
 * [How to create your first GH issue?](#how-to-find-high-priority-issues)
-
 * [How to vote on GH issues?](#how-to-vote-on-gh-issues)
 
 -------
@@ -40,10 +36,8 @@ Explorations will be made in the working files, and merged into the main file on
 
 ### UX/UI process within the team
 
-> **Note:** Everything is an iteration all the time and can change!
-
-> **Note**
-> This is a note
+> **Note:**
+> Everything is an iteration all the time and can change!
 
 1. Someone who cares creates meta-board issue
 1. Refinement meeting (with people who should be involved)
