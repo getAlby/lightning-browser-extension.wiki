@@ -30,9 +30,11 @@ At Alby we are committed to bring Bitcoin payments to the web with in-browser pa
 
 Anyone can join and start contributing to the success of Bitcoin payments' global adoption. We use Bitcoin Design principles in our design process. Open Design is at the core of our design process. Open design is about global collaboration that balances the free exchange of design information, the independence of individual designers and the collective power of collaboration. If you want to know more about the [open design principles](https://bitcoin.design/guide/getting-started/open-design/), [Bitcoin technology](https://bitcoin.design/guide/getting-started/technology-primer/) and [more](https://bitcoin.design/guide/)
 
-As a designer you can view our [latest design files in Figma](https://www.figma.com/file/xwGXHxW4FWpV03Tt37atZv/Extension-1.10.0) and find GH issues 
+As a designer you can view our [latest design files in Figma](https://www.figma.com/file/xwGXHxW4FWpV03Tt37atZv/Extension-1.10.0) and find Github issues 
 
 Explorations will be made in the working files, and merged into the main file once consensus is reached.
+
+Further design relate files can be found in [our Gitbook](https://app.gitbook.com/o/uiUeRqI074apbV0PWsyf/s/fpwHkrrGXtU8Wi5IO8a6/the-formal-stuff/alby-files).
 
 ### UX/UI process within the team
 
@@ -53,17 +55,17 @@ __________
 
 ## How to find high priority issues?
 
-On GH, anyone can sort issues with most [👍 ](https://emojipedia.org/thumbs-up/) or sort by design labeled issues.
+On Github, anyone can sort issues with most [👍 ](https://emojipedia.org/thumbs-up/) or [sort by design labeled issues](https://github.com/getAlby/lightning-browser-extension/issues?q=is%3Aissue+is%3Aopen+label%3Adesign).
 
 ---------
 
-## How to create your first GH issue?
+## How to create your first Github issue?
 
 [Link to the article](https://docs.github.com/en/issues/tracking-your-work-with-issues/creating-an-issue)
 
 ----------
 
-## How to vote on GH issues?
+## How to vote on Gihub issues?
 
 Go to [feedback.getalby.com](https://feedback.getalby.com/) and upvote pressing issues.
 
