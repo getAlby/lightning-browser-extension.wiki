@@ -2,6 +2,8 @@
 
 Connect Alby to LND-2 and you can use the regtest publisher on [publisher.regtest.getalby.com](https://publisher.regtest.getalby.com/) to test payments (reload the page to get a new invoice).
 
+The certificate and the macaroon are in HEX format below. If you need those as files use `xxd -r -p` t convert them.
+
 ### LND-1
 Website: https://website.regtest.getalby.com (reload the page to get a new invoice)
 
