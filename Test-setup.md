@@ -40,6 +40,7 @@ https://lnd2.regtest.getalby.com
 
 ### LND-3
 
+**Temporarily down for maintenance** 
 :information_source: This node only has an RPC interface, you cannot import it in Alby at the moment.
 
 **Address:**
