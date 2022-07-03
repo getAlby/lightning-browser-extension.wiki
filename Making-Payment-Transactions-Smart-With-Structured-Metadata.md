@@ -23,16 +23,16 @@ sendPayment(paymentRequest: string, metadata?: string): Promise<SendPaymentRespo
 ![image](https://user-images.githubusercontent.com/55848322/176043862-d209e3de-2c61-4280-b57f-82594181ef03.png)
 
 
-## Working/architecture of this spec
+## Architecture of this spec
 
 
-### Extend sendPayment method with optional parameter ```metadata```
+### 1. Extend sendPayment method with optional parameter ```metadata```
 
 ```
 sendPayment(paymentRequest: string, metadata?: string): Promise<SendPaymentResponse>;
 ```
 
-### Metadata Format used by the site to provide to Wallet
+### 2. Metadata Format used by the site to provide to the Wallet
 
 Use Schema.org specifications to structure metadata in form of ```JSON-LD```
 
@@ -54,11 +54,11 @@ Metadata = {
 ```
 
 
-### How to use Schema.org
+### 3. How to use Schema.org to structure metadata in JSON-LD format
 
 Go through our documentation for this - [Here](https://gist.github.com/pavanjoshi914/129cd1f718fba2ccbc9270eb9ae6c973)
 
-## Doing after-payment actions on metadata after passing it to the wallet
+### 4. Doing after-payment actions on metadata after passing it to the wallet
 
 ```
 webln.sendPayment(Bolt 11 invoice, Metadata)
