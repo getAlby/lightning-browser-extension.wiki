@@ -56,7 +56,7 @@ Metadata = {
 
 ### 3. How to use Schema.org to structure metadata in JSON-LD format
 
-Go through our documentation for this - [Here](https://gist.github.com/pavanjoshi914/129cd1f718fba2ccbc9270eb9ae6c973)
+Go through our documentation for this - [Here](https://github.com/getAlby/lightning-browser-extension/wiki/Structuring-Transaction-Metadata-Using-Schema.org-Specifications)
 
 ### 4. Doing after-payment actions on metadata after passing it to the wallet
 
