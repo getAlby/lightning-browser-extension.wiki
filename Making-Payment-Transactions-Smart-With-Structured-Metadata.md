@@ -43,8 +43,7 @@ eg.
 ```
 var Metadata = {};
 Metadata = {
-          "@context": "https://schema.org",
-          "@type": "AudioObject",
+          "type": "AudioObject",
           "name": title,
           "creator": artist,
           "image": image         
@@ -52,7 +51,6 @@ Metadata = {
         
   export var Metadata;
 ```
-
 
 ### 3. How to use Schema.org to structure metadata in JSON-LD format
 
