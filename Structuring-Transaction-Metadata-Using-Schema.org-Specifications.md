@@ -7,8 +7,8 @@
 
 ```
 {
-  "@context": "https://schema.org",
-  "@type": "AudioObject",
+  
+  "type": "AudioObject",
   "contentUrl": "http://media.freesound.org/data/0/previews/719__elmomo__12oclock_girona_preview.mp3",
   "description": "Recorded on a terrace of Girona a sunday morning",
   "duration": "T0M15S",
@@ -23,8 +23,8 @@ Schemas provided by [Schema.org](https://schema.org/) hold a number of propertie
 
 ```
 {
-  "@context": "https://schema.org",
-  "@type": "Type of Scheme. eg. AudioObject",
+
+  "type": "Type of Scheme. eg. AudioObject",
   // all the properties under AudioObject scheme
   
 }
@@ -57,15 +57,14 @@ eg. ```startTime``` property, its expected type is ```Time``` or ```DateTime``` 
 
 ```
 {
-  "@context": "https://schema.org",
-  "@type": "AudioObject",
+  "type": "AudioObject",
   "contentUrl": "http://media.freesound.org/data/0/previews/719__elmomo__12oclock_girona_preview.mp3",
   "description": "Recorded on a terrace of Girona a sunday morning",
   "duration": "T0M15S",
   "encodingFormat": "audio/mpeg",
   "name": "12oclock_girona.mp3",
   "startTime": {
-	"@type": "DateTime"
+	"type": "DateTime"
 	"arrivalTime": ""
 	"bookingTime": ""
 	// other properties of datetime class.
@@ -82,7 +81,7 @@ eg. Consider a children property from ```Person``` schema. A person can have mor
 ```
 "children": [
 {
-	"@type": "Person"
+	"type": "Person"
 	"name": ["children 1", "children 2"]
 }
 
