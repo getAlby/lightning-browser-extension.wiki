@@ -14,8 +14,8 @@
     - [ ] not email
     - [ ] existing email, right password 
     - [ ] existing email, wrong password 
-    - [ ] new email, correct password (6 and more characters), wrong email format for «Choose your Lightning Address» BUG: no error 
-    - [ ] new email, password 6 and more, existing Alby account BUG: browser error, should be UI error
+    - [ ] new email, correct password (6 and more characters), wrong email format for «Choose your Lightning Address» 
+    - [ ] new email, password 6 and more, existing Alby account 
         - [ ] Choose Password 
     - [ ] password is lee than 6 symbols
     - [ ] password is 6 symbols and more
@@ -29,7 +29,7 @@ Existing email, valid password , Alby account not entered
 - [ ] «Connect to lightning / Success Page» appears 
 - [ ] Press «Continue»
 - [ ] Done / Success page appears
-- [ ] Scan OR code -  !! No information on further steps available 
+- [ ] Scan OR code
 - [ ] Press «Give it a try now»
 - [ ] «The Bitcoin Lightning wallet for your online experience» appears 
 - [ ] Press «Pay 25 sats» 
