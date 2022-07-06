@@ -2,7 +2,7 @@
 
 ## Onboarding
 
-### [Onboarding](https://github.com/getAlby/lightning-browser-extension/wiki/As-a-new-user-I-want--to-start-using-Alby-with-Alby-Wallet-(onboarding))t
+### [Onboarding](https://github.com/getAlby/lightning-browser-extension/wiki/As-a-new-user-I-want--to-start-using-Alby-with-Alby-Wallet-(onboarding))
 
 ### Setting up Alby with a LND node
 Test nodes can be used here: https://github.com/getAlby/lightning-browser-extension/wiki/Test-setup
