@@ -4,14 +4,6 @@
 
 ### Setting up Alby with an Alby account
 
-1. When I install Alby
-2. Then the onboarding pages should open automatically
-3. When I choose a password and continue
-4. And select "Alby" as wallet
-5. And enter my email address and password
-6. Then I should see..
-
-
 ### Setting up Alby with a LND node
 Test nodes can be used here: https://github.com/getAlby/lightning-browser-extension/wiki/Test-setup
 
