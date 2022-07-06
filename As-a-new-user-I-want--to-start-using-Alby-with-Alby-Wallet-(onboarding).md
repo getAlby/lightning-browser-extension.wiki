@@ -5,15 +5,15 @@
 - [ ] Press «yes»
 - [ ] Welcome page
 - [ ] Press «get started»
-- [ ] Password creation and confirmation (Suggestion: password requirements needed! It is possible to use only one figure now)
+- [ ] Password creation and confirmation
 - [ ] Lighting wallet connection page appears
 - [ ] Choose Alby Wallet
 - [ ] «Connect to lightning» opens
 - [ ] Input Email 
     - [ ] new email
     - [ ] not email
-    - [ ] existing email, right password (system ignores «Choose your Lightning Address» input)
-    - [ ] existing email, wrong password (BUG: no respond)
+    - [ ] existing email, right password 
+    - [ ] existing email, wrong password 
     - [ ] new email, correct password (6 and more characters), wrong email format for «Choose your Lightning Address» BUG: no error 
     - [ ] new email, password 6 and more, existing Alby account BUG: browser error, should be UI error
         - [ ] Choose Password 
@@ -29,7 +29,7 @@ Existing email, valid password , Alby account not entered
 - [ ] «Connect to lightning / Success Page» appears 
 - [ ] Press «Continue»
 - [ ] Done / Success page appears
-- [ ] Scan OR code -  !! No information on further steps available (Tried to scan with Zeus - receiving error)
+- [ ] Scan OR code -  !! No information on further steps available 
 - [ ] Press «Give it a try now»
 - [ ] «The Bitcoin Lightning wallet for your online experience» appears 
 - [ ] Press «Pay 25 sats» 
