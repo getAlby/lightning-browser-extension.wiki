@@ -1,0 +1,43 @@
+- [ ] Press «install Alby»
+- [ ] Google Chrome shop appears 
+- [ ] Press «add to Chrome»
+- [ ] Pop up window asking for permission 
+- [ ] Press «yes»
+- [ ] Welcome page
+- [ ] Press «get started»
+- [ ] Password creation and confirmation (Suggestion: password requirements needed! It is possible to use only one figure now)
+- [ ] Lighting wallet connection page appears
+- [ ] Choose Alby Wallet
+- [ ] «Connect to lightning» opens
+- [ ] Input Email 
+    - [ ] new email
+    - [ ] not email
+    - [ ] existing email, right password (system ignores «Choose your Lightning Address» input)
+    - [ ] existing email, wrong password (BUG: no respond)
+    - [ ] new email, correct password (6 and more characters), wrong email format for «Choose your Lightning Address» BUG: no error 
+    - [ ] new email, password 6 and more, existing Alby account BUG: browser error, should be UI error
+        - [ ] Choose Password 
+    - [ ] password is lee than 6 symbols
+    - [ ] password is 6 symbols and more
+- [ ] Choose your Lightning Address 
+    - [ ] existing @getalby.com wallet
+    - [ ] new @getalby.com wallet
+    - [ ] empty @getalby.com input
+    - [ ] wrong email format @getalby.com
+Existing email, valid password , Alby account not entered
+- [ ] Press «Continue»
+- [ ] «Connect to lightning / Success Page» appears 
+- [ ] Press «Continue»
+- [ ] Done / Success page appears
+- [ ] Scan OR code -  !! No information on further steps available (Tried to scan with Zeus - receiving error)
+- [ ] Press «Give it a try now»
+- [ ] «The Bitcoin Lightning wallet for your online experience» appears 
+- [ ] Press «Pay 25 sats» 
+- [ ] Pop up window «Connect with getalby.com» appears
+- [ ] Press «Confirm»
+- [ ] Transaction window appears
+    - [ ] Check «set a budget»
+        - [ ] Input «set a budget» appears
+    - [ ] Don’t check «set a budget»
+- [ ] Press «confirm» 
+- [ ] ERROR: not enough balance. Make sure you have at least 1%% reserved for potential fees (Request failed with status code 400)
