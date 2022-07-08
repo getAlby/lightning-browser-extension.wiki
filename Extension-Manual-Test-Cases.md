@@ -7,8 +7,8 @@
 ### Setting up Alby with a LND node
 Test nodes can be used here: https://github.com/getAlby/lightning-browser-extension/wiki/Test-setup
 
-### As existing logged-in user I want to continue using Alby[
-](https://github.com/getAlby/lightning-browser-extension/wiki/As-existing-logged-in-user-I-want-to-continue-using-Alby)
+### [As existing logged-in user I want to continue using Alby]
+(https://github.com/getAlby/lightning-browser-extension/wiki/As-existing-logged-in-user-I-want-to-continue-using-Alby)
 
 ## Account Management
 
