@@ -1,6 +1,6 @@
-Click on the extension icon
-The "unlock to continue" pop-up window will appear
-Enter your password 
+* Click on the extension icon
+* The "unlock to continue" pop-up window will appear
+* Enter your password 
     - [ ] Enter correct password 
 The "Resend Transactions" window will pop up 
     - [ ] Enter wrong password 
