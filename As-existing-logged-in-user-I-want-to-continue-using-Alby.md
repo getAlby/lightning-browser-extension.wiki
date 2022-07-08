@@ -2,6 +2,9 @@
 * The "unlock to continue" pop-up window appears
 * Enter your password 
     - Enter correct password 
-> The "Resend Transactions" window will pop up 
+***
+The "Resend Transactions" window will pop up 
     - Enter wrong password 
-> An "Invalid Password" notification appears
+
+***
+An "Invalid Password" notification appears
