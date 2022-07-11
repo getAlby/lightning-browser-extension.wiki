@@ -31,8 +31,8 @@ Test nodes can be used here: https://github.com/getAlby/lightning-browser-extens
 
 ## Manual Receiving / Creating an invoice
 
-### Creating a new invoice
-
+### As user I want to add funds to my Alby account ([
+](https://github.com/getAlby/lightning-browser-extension/wiki/As-user-I-want-to-add-funds-to-my-Alby-account))
 ### Paid invoice
 
 ## Sending on Social Media Platforms
