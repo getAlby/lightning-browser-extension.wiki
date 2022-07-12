@@ -23,7 +23,7 @@ Test nodes can be used here: https://github.com/getAlby/lightning-browser-extens
 
 ## Manual Sending
 
-### As user I want to send funds
+### [As user I want to send funds](https://github.com/getAlby/lightning-browser-extension/wiki/As-user-I-want-to-send-funds)
 
 ### Sending to a Lightning Address
 
