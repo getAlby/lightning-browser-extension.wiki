@@ -1,7 +1,7 @@
-Click on Alby Extension Icon
-Pop up window appears
-Click on the "menu" button in the right
-The menu appears
-Press on "settings"
-"Settings" page appears 
-In the line "Language" choose the preferred one 
+1. Click on Alby Extension Icon
+2. Pop up window appears
+3. Click on the "menu" button in the right
+4. The menu appears
+5. Press on "settings"
+6. "Settings" page appears 
+7. In the line "Language" choose the preferred one 
