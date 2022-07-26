@@ -56,10 +56,12 @@ rpc.lnd3.regtest.getalby.com:443
 ```
 ### Where to spend testnet coins
 https://starblocks.acinq.co (oldest testnet store selling blockachino's)
+
 More places? Please add them here
 ### Thunderhub
 
 https://thunderhub.regtest.getalby.com
+
 password: getalby (all 3 nodes)
 
 ## C-Lightning 1
