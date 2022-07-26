@@ -1,11 +1,9 @@
-## LND Regtest accounts
-
-Connect Alby to LND-2 and you can use the regtest publisher on [publisher.regtest.getalby.com](https://publisher.regtest.getalby.com/) to test payments (reload the page to get a new invoice).
+## LND Testnet accounts
+The Alby test environment has migrated from regtest to testnet. Below you can find the details to connect to these testnet nodes. Be aware that any reference to "regtest" or "simnet" is because of legacy reasons, all test nodes are now on Bitcoin testnet.
 
 The certificate and the macaroon are in HEX format below. If you need those as files use `xxd -r -p` t convert them.
 
 ### LND-1
-Website: https://website.regtest.getalby.com (reload the page to get a new invoice)
 
 **Address:**
 ```
@@ -58,6 +56,8 @@ rpc.lnd3.regtest.getalby.com:443
 ```
 
 ## C-Lightning 1
+
+**Temporary down for maintenance**
 **Address:**
 ```
 https://cln1.regtest.getalby.com
@@ -80,7 +80,7 @@ curl -k https://cln1.regtest.getalby.com/rpc -d '{"method": "getinfo", "params":
 ```
 
 ## Eclair-1
-
+**Temporary down for maintenance**
 **Address:**
 ```
 https://eclair-1.regtest.getalby.com
@@ -114,3 +114,10 @@ URI would be:
 ```sh
 lndhub://7xg1FoVTOKmac7fguJfr:7xg1FoVTOKmac7fguJfr@lndhub.regtest.getalby.com
 ```
+### Where to spend testnet coins
+https://starblocks.acinq.co (oldest testnet store selling blockachino's)
+More places? Please add them here
+### Thunderhub
+
+https://thunderhub.regtest.getalby.com
+password: getalby (all 3 nodes)
