@@ -20,6 +20,8 @@ Test nodes can be used here: https://github.com/getAlby/lightning-browser-extens
 
 ### Deleting an account
 
+### As a user I need to use my Alby account not on my laptop and I want to log out after
+
 ### For the existing email I want to create LN address
 
 ### [As a user I want to recover my password](https://github.com/getAlby/lightning-browser-extension/wiki/As-a-user-I-want-to-recover-my-password-(new-on-the-issue-1137))
