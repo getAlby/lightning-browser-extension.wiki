@@ -59,6 +59,10 @@ https://starblocks.acinq.co (oldest testnet store selling blockachino's)
 
 https://htlc.me
 
+https://testnet.lnmarkets.com/
+
+https://testnet.boltz.exchange/
+
 More places? Please add them here
 ### Thunderhub
 
