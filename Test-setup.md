@@ -56,6 +56,7 @@ rpc.lnd3.regtest.getalby.com:443
 ```
 ### Where to spend testnet coins
 https://starblocks.acinq.co (oldest testnet store selling blockachino's)
+https://htlc.me
 
 More places? Please add them here
 ### Thunderhub
