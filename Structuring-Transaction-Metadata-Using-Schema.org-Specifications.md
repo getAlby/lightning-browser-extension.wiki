@@ -1,9 +1,9 @@
 ## Introduction
 [Schema.org](https://schema.org/) basically provides structuring of data for marking up websites, but we can use the same rules for the structuring of metadata for our purpose instead of creating a new set of specifications for structuring.
 
-## [Schema.org](https://schema.org/) JSON-LD format
+## [Schema.org](https://schema.org/) JSON format
 
-[Schema.org](https://schema.org/) provides a variety of schema to give structure to the data, in a variety of formats. One of the important formats we can use for the structuring of metadata is the JSON-LD format.
+[Schema.org](https://schema.org/) provides a variety of schema to give structure to the data, in a variety of formats. One of the important formats we can use for the structuring of metadata is the JSON format.
 
 ```
 {
