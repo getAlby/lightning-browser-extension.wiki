@@ -14,7 +14,7 @@ Test nodes can be used here: https://github.com/getAlby/lightning-browser-extens
 
 ### Account list
 
-### Adding a new account
+### [As a user I want to add a new account](https://github.com/getAlby/lightning-browser-extension/wiki/As-a-user-I-want-to-add-a-new-account)
 
 ### [As a user I want to change the name of my account](https://github.com/getAlby/lightning-browser-extension/wiki/As-a-user-I-want-to-change-the-name-of-my-account)
 
