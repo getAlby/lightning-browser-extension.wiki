@@ -16,8 +16,8 @@ Test nodes can be used here: https://github.com/getAlby/lightning-browser-extens
 
 ### [As a user I want to add a new account](https://github.com/getAlby/lightning-browser-extension/wiki/As-a-user-I-want-to-add-a-new-account)
 
-### As a user I want to change my unlock account password 
- 
+### [As a user I want to change my unlock account password](https://github.com/getAlby/lightning-browser-extension/wiki/As-a-user-I-want-to-change-my-unlock-account-password) 
+
 ### [As a user I want to change the name of my account](https://github.com/getAlby/lightning-browser-extension/wiki/As-a-user-I-want-to-change-the-name-of-my-account)
 
 ### [As a user I want to delete my account](https://github.com/getAlby/lightning-browser-extension/wiki/As-a-user-I-want-to-delete-my-account)
