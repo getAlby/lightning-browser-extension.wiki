@@ -65,7 +65,7 @@ On Github, anyone can sort issues with most [👍 ](https://emojipedia.org/thumb
 
 ----------
 
-## How to vote on Gihub issues?
+## How to vote on Github issues?
 
 Go to [feedback.getalby.com](https://feedback.getalby.com/) and upvote pressing issues.
 
