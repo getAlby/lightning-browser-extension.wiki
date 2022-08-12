@@ -10,6 +10,8 @@ Test nodes can be used here: https://github.com/getAlby/lightning-browser-extens
 
 ## Account Management
 
+### [As a new user I want to create account with Alby]
+
 ### [As existing logged-in user I want to continue using Alby](https://github.com/getAlby/lightning-browser-extension/wiki/As-existing-logged-in-user-I-want-to-continue-using-Alby)
 
 ### Account list
