@@ -3,7 +3,7 @@
 **Content:**
 
 * [What is Open-source Design?](#what-is-open-source-design)
-* [What is the ✨ Alby Design Process ✨?](#what-is-the--alby-design-process--)
+* [What is the ✨ Alby Design Process ✨?](#what-is-the--alby-design-process-)
 * [How to find high priority issues?](#how-to-find-high-priority-issues)
 * [How to create your first GH issue?](#how-to-find-high-priority-issues)
 * [How to vote on GH issues?](#how-to-vote-on-gh-issues)
