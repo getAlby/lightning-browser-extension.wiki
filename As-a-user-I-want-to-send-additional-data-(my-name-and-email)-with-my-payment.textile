@@ -1,0 +1,8 @@
+1. Click on the Extension icon
+2. Input your pin
+3. Click "Unlock"
+4. Click on the menu on the right 
+5. Click on "Settings"
+6. Scroll down to "Personal data"
+7. Input your name
+8. Input your email
