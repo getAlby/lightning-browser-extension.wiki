@@ -32,6 +32,8 @@ Test nodes can be used here: https://github.com/getAlby/lightning-browser-extens
 
 ### [As a user I need to recover my password](https://github.com/getAlby/lightning-browser-extension/wiki/As-a-user-I-need-to-recover-my-password)
 
+### [As a user I want to send additional data (my name and email) with my payment](https://github.com/getAlby/lightning-browser-extension/wiki/As-a-user-I-want-to-send-additional-data-(my-name-and-email)-with-my-payment)
+
 ### [For the existing email I want to create LN address](https://github.com/getAlby/lightning-browser-extension/wiki/For-the-existing-email-I-want-to-create-LN-address)
 
 ### [As a user I want to recover my password](https://github.com/getAlby/lightning-browser-extension/wiki/As-a-user-I-want-to-recover-my-password-(new-on-the-issue-1137))
