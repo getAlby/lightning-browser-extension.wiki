@@ -1,7 +1,7 @@
-* Click on the extension icon
-* The "unlock to continue" pop-up window appears
-* Enter your password 
-    -  Enter correct password 
+1. Click on the extension icon
+2. The "unlock to continue" pop-up window appears
+3. Enter your pin
+    -  Enter correct pin 
 The "Resend Transactions" window will pop up 
-    -  Enter wrong password 
+    -  Enter wrong pin
 An "Invalid Password" notification appears
