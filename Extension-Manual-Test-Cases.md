@@ -24,7 +24,7 @@ Test nodes can be used here: https://github.com/getAlby/lightning-browser-extens
 
 ### [As a user I want to update my email](https://github.com/getAlby/lightning-browser-extension/wiki/As-a-user-I-want-to-update-my-email)
 
-### [As a user I want to update my password]
+### [As a user I want to update my password](https://github.com/getAlby/lightning-browser-extension/wiki/As-a-user-I-want-to-update-my-password)
 
 ### [As a user I want to delete my account](https://github.com/getAlby/lightning-browser-extension/wiki/As-a-user-I-want-to-delete-my-account)
 
