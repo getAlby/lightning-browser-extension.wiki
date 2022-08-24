@@ -42,7 +42,7 @@ Test nodes can be used here: https://github.com/getAlby/lightning-browser-extens
 
 ### [As a user I want to review my past transactions](https://github.com/getAlby/lightning-browser-extension/wiki/As-a-user-I-want-to-review-my-past-transactions)
 
-### [As a user I need help with Alby](https://github.com/getAlby/lightning-browser-extension/wiki/As-user-I-need-help-with-Alby)
+### [As a user I need help with Alby](https://github.com/getAlby/lightning-browser-extension/wiki/As--a-user-I-need-help-with-Alby)
 
 ###  As a user I remember only the lightning address and want to connect
 
