@@ -44,6 +44,8 @@ Test nodes can be used here: https://github.com/getAlby/lightning-browser-extens
 
 ### [As a user I need help with Alby](https://github.com/getAlby/lightning-browser-extension/wiki/As--a-user-I-need-help-with-Alby)
 
+### [As a user I want to give a feedback](https://github.com/getAlby/lightning-browser-extension/wiki/As-a-user-I-want-to-give-a-feedback)
+
 ###  As a user I remember only the lightning address and want to connect
 
 ## Manual Sending
