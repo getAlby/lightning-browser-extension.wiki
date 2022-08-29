@@ -62,7 +62,8 @@ Test nodes can be used here: https://github.com/getAlby/lightning-browser-extens
 
 ## Sending on Social Media Platforms
 
-### Twitter
+### [Sending Bitcoin on Twitter](https://github.com/getAlby/lightning-browser-extension/wiki/Sending-Bitcoin-on-Twitter)
+
 ### YouTube
 
 ## Sending on websites with meta tag
