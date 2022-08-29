@@ -46,17 +46,12 @@ Test nodes can be used here: https://github.com/getAlby/lightning-browser-extens
 
 ###  As a user I remember only the lightning address and want to connect
 
-## Manual Sending
+## Manual Sending 
 
 ### [As user I want to send funds](https://github.com/getAlby/lightning-browser-extension/wiki/As-user-I-want-to-send-funds)
 
 ### [As a user I want to send invoice](https://github.com/getAlby/lightning-browser-extension/wiki/As-a-user-I-want-to-send-invoice)
 
-### Sending to a Lightning Address
-
-### Sending to a lightning invoice
-
-#### Scanning an invoice QR code
 
 ## Manual Receiving / Creating an invoice
 
