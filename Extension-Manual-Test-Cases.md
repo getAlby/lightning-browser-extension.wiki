@@ -64,7 +64,9 @@ Test nodes can be used here: https://github.com/getAlby/lightning-browser-extens
 
 ### [As a user I want to create invoice](https://github.com/getAlby/lightning-browser-extension/wiki/As-a-user-I-want-to-create-invoice)
 
-## Sending on Social Media Platforms
+### [As a user I want to send invoice](https://github.com/getAlby/lightning-browser-extension/wiki/As-a-user-I-want-to-send-invoice)
+
+### Sending on Social Media Platforms
 
 ### Twitter
 ### YouTube
