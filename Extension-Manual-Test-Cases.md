@@ -14,8 +14,6 @@ Test nodes can be used here: https://github.com/getAlby/lightning-browser-extens
 
 ### [As existing logged-in user I want to continue using Alby](https://github.com/getAlby/lightning-browser-extension/wiki/As-existing-logged-in-user-I-want-to-continue-using-Alby)
 
-### Account list
-
 ### [As a user I want to add a new account](https://github.com/getAlby/lightning-browser-extension/wiki/As-a-user-I-want-to-add-a-new-account)
 
 ### [As a user I want to change my unlock account password](https://github.com/getAlby/lightning-browser-extension/wiki/As-a-user-I-want-to-change-my-unlock-account-password) 
