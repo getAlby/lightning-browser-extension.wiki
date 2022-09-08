@@ -72,28 +72,12 @@ password: getalby (all 3 nodes)
 
 ## C-Lightning 1
 
-**Temporary down for maintenance**
+To connect using `Commando`
 
-**Address:**
-```
-https://cln1.regtest.getalby.com
-```
+`032e2444c5bb14c5eb2bf8ebdfd102c162609956aa995b7c7d373ca378deedb5c7@46.101.69.118:9735`
 
-**username:**
-```
-admin
-```
+Admin Rune: `_ZbYJ-qlyDn0k4rnRzZQzuY3wSG1dJNLaTvfQFrs44c9Mg==`
 
-**password:**
-```
-OqXx0BesfN7WAgmQaL2I
-```
-
-Use the same password as an API key to connect to the Sparko REST API. 
-
-```sh
-curl -k https://cln1.regtest.getalby.com/rpc -d '{"method": "getinfo", "params": []}' -H 'X-Access: OqXx0BesfN7WAgmQaL2I'
-```
 
 ## Eclair-1
 **Temporary down for maintenance**
