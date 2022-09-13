@@ -29,10 +29,13 @@ Payout: 350k sat
 
 **Bounty patrons**: [Einundzwanzig Community](https://einundzwanzig.space/) (250k sat) - anonymous (100k sat)
 
+
 ## Create a WebLN boost widget
 
 Description: Extract the makers.bolt.fun voting button (e.g. see the [story page](https://makers.bolt.fun/blog/post/story/99/sign-in-with-lightning) in a reusable widget that can be embedded in to any website. 
 Similar to [Rene's widget](https://widgets.twentyuno.net/). This can be a Boost button that counts up the longer the user presses the button and then sends sats using WebLN. 
+
+Payout: 75k sat
 
 
 ## Integrate Lightning payments in a music player
@@ -45,11 +48,15 @@ Same for the [Nuclear player](https://nuclear.js.org/)
 
 We're pretty excited about this possibility and you'll get detailed support from the Alby team.
 
+Payout: 350k sat
+
+
 ## Add Value 4 Value to a RSS Reader
 
 [Feedbin](https://github.com/feedbin) is a popular hosted and open source RSS reader. Similar to podcast players we can integrate lightning Value 4 Valye payments into an RSS reader. The reader extracts the lightning details (e.g. the keysend information similar to the podcast:value tag) and allows the user to send lightning payments to the author directly from the reader. 
 Integrate WebLN or the Alby OAuth API to make this possible.
- 
+
+Payout: 350k sat
 
 ## Support keysend payments for tipping options
 
