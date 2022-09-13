@@ -29,6 +29,27 @@ Payout: 350k sat
 
 **Bounty patrons**: [Einundzwanzig Community](https://einundzwanzig.space/) (250k sat) - anonymous (100k sat)
 
+## Create a WebLN boost widget
+
+Description: Extract the makers.bolt.fun voting button (e.g. see the [story page](https://makers.bolt.fun/blog/post/story/99/sign-in-with-lightning) in a reusable widget that can be embedded in to any website. 
+Similar to [Rene's widget](https://widgets.twentyuno.net/). This can be a Boost button that counts up the longer the user presses the button and then sends sats using WebLN. 
+
+
+## Integrate Lightning payments in a music player
+
+Use the Alby OAuth Wallet API to allow users to stream payments from one of the open source music players to the artists.
+
+This bounty needs some research first and we need to check what is possible and then integrate the Alby OAuth API into the players. 
+For example: an idea is to extract lightning payment details (as Alby currently already does) from YouTube channels and videos and allow the [YouTube-Music player app](https://github.com/steve228uk/YouTube-Music) to send payments/boosts to the artists while listening to the tracks.
+Same for the [Nuclear player](https://nuclear.js.org/)
+
+We're pretty excited about this possibility and you'll get detailed support from the Alby team.
+
+## Add Value 4 Value to a RSS Reader
+
+[Feedbin](https://github.com/feedbin) is a popular hosted and open source RSS reader. Similar to podcast players we can integrate lightning Value 4 Valye payments into an RSS reader. The reader extracts the lightning details (e.g. the keysend information similar to the podcast:value tag) and allows the user to send lightning payments to the author directly from the reader. 
+Integrate WebLN or the Alby OAuth API to make this possible.
+ 
 
 ## Support keysend payments for tipping options
 
@@ -42,6 +63,8 @@ Payout: 250k sat
 **Bounty patrons**: anonymous
 
 ## Linux installer for the Alby companion app
+
+Currently worked on. PR: https://github.com/getAlby/alby-installer-linux/pull/4
 
 Description: To connect to nodes behind Tor Alby uses a so called [native companion app](https://github.com/getAlby/alby-companion-rs). For [Windows](https://github.com/getAlby/alby-installer-windows) and for [MacOS](https://github.com/getAlby/alby-installer-macos) we have installers to copy the executable and configure the browser to use the companion app. This is missing for Linux. 
 This is basically a simple app that copies some files and generates a browser specific JSON file.
@@ -64,12 +87,25 @@ Payout: 40k sat
 **Bounty patrons**: [Einundzwanzig Community](https://einundzwanzig.space/) (40k sat).
 
 
+## Contribute to the translation of Alby
+
+Description: Contribute to the translation of Alby into your language. See [readme for details](https://github.com/getAlby/lightning-browser-extension#translations) 
+
+We probably pay out this Bounty based on the amount of translation keys translated. 
+
 
 ## Guides and video guides
 
 Description: Our goal should be to make it as easy as possible for new users to get onboarded and learn how to setup and use Alby. For this Alby needs better user guides. 
 This bounty is for any guide contributions of any form. This can be for example written or as a video.
-Here are a few ideas: How to connect Alby to your LND node? How to use your BlueWallet lightning account with Alby? What are website budgets and how to use it?
+Here are a few ideas: 
+
+* How to connect Alby to your LND node
+* How to receiving sats for YouTube (or Soundcloud, or ...) channels and videos
+* How to setup your WordPress website to receive lightning payments (paywall or tips)
+* How do podcasting 2.0 Value 4 Value payments work and how are they setup
+* How to connect your Podverse podcast player to your Alby account
+* How to enable Value 4 Value payments for your website
 
 Payout: 40k sat 
 
