@@ -46,6 +46,8 @@ This bounty needs some research first and we need to check what is possible and 
 For example: an idea is to extract lightning payment details (as Alby currently already does) from YouTube channels and videos and allow the [YouTube-Music player app](https://github.com/steve228uk/YouTube-Music) or [Nuclear player](https://nuclear.js.org/)
  (or some other player) to send payments/boosts to the artists while listening to the tracks.
 
+Also an option could be to add WebLN to a web player like [amplitudejs](https://521dimensions.com/open-source/amplitudejs)
+
 This first needs some research on what is possible, but we're pretty excited about this and you'll get detailed support from the Alby team.
 
 Payout: 350k sat
