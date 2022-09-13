@@ -43,10 +43,10 @@ Payout: 75k sat
 Use the Alby OAuth Wallet API to allow users to stream payments from one of the open source music players to the artists.
 
 This bounty needs some research first and we need to check what is possible and then integrate the Alby OAuth API into the players. 
-For example: an idea is to extract lightning payment details (as Alby currently already does) from YouTube channels and videos and allow the [YouTube-Music player app](https://github.com/steve228uk/YouTube-Music) to send payments/boosts to the artists while listening to the tracks.
-Same for the [Nuclear player](https://nuclear.js.org/)
+For example: an idea is to extract lightning payment details (as Alby currently already does) from YouTube channels and videos and allow the [YouTube-Music player app](https://github.com/steve228uk/YouTube-Music) or [Nuclear player](https://nuclear.js.org/)
+ (or some other player) to send payments/boosts to the artists while listening to the tracks.
 
-We're pretty excited about this possibility and you'll get detailed support from the Alby team.
+This first needs some research on what is possible, but we're pretty excited about this and you'll get detailed support from the Alby team.
 
 Payout: 350k sat
 
