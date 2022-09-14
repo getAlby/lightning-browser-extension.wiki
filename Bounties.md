@@ -25,7 +25,7 @@ Think about creating a concept first. A concept can help to align before any dev
 
 Description: PeerTube is a free and open-source, decentralized, federated video platform. For example [BitcoinTV](https://bitcointv.com/) uses peer-tube to provide their great service. Alby already supports tipping to Lightning Addresses on Twitter, YouTube and BitcoinTV. But a native integration of Lightning payments into peer-tube instances would allow much more functionalities for visitors and creators. You can think of a Wordpress widget for accepting Lightning payments but for video platforms running on peer-tube.
 
-Payout: 350k sat
+Payout: 350k sats
 
 **Bounty patrons**: [Einundzwanzig Community](https://einundzwanzig.space/) (250k sat) - anonymous (100k sat)
 
@@ -35,14 +35,16 @@ Payout: 350k sat
 Description: Extract the makers.bolt.fun voting button (e.g. see the [story page](https://makers.bolt.fun/blog/post/story/99/sign-in-with-lightning) in a reusable widget that can be embedded in to any website. 
 Similar to [Rene's widget](https://widgets.twentyuno.net/). This can be a Boost button that counts up the longer the user presses the button and then sends sats using WebLN. 
 
-Payout: 75k sat
+Payout: 75k sats
 
-## Value 4 Value webplayer with boost and sats streaming option
+
+## Value 4 Value web-player with boost and sats streaming option
 
 Description: [Many podcasts](https://podcastindex.org/podcast/value4value) integrate lightning based Value 4 Value payments that allow listeners (with a player that supports it) to stream payments and send [boostagrams](https://github.com/lightning/blips/blob/master/blip-0010.md) to the podcaster. All this based on  open standards. This bounty is to integrate the [WebLN](https://www.webln.guide) JavaScript interface into a web audio player that allows podcasters to embed their episodes on their websites and listeners to send boosts from the web.
 See for example the player on [nodesignal.space](https://nodesignal.space/2022/09/11/nodesignal-talk-e46-starbackr-mit-egge/). 
-As player could be used [amplitudejs](https://521dimensions.com/open-source/amplitudejs) or [howlerjs](https://howlerjs.com/) for example.
+As player could be used: [shikwasa](https://shikwasa.js.org/) or [amplitudejs](https://521dimensions.com/open-source/amplitudejs) or [howlerjs](https://howlerjs.com/) for example.
 
+Payout: 75k sats
 
 ## Integrate Lightning payments in a music player
 
@@ -56,7 +58,7 @@ Also an option could be to add WebLN to a web player like [amplitudejs](https://
 
 This first needs some research on what is possible, but we're pretty excited about this and you'll get detailed support from the Alby team.
 
-Payout: 350k sat
+Payout: 350k sats
 
 
 ## Add Value 4 Value to a RSS Reader
@@ -64,7 +66,7 @@ Payout: 350k sat
 [Feedbin](https://github.com/feedbin) is a popular hosted and open source RSS reader. Similar to podcast players we can integrate lightning Value 4 Valye payments into an RSS reader. The reader extracts the lightning details (e.g. the keysend information similar to the podcast:value tag) and allows the user to send lightning payments to the author directly from the reader. 
 Integrate WebLN or the Alby OAuth API to make this possible.
 
-Payout: 350k sat
+Payout: 350k sats
 
 ## Support keysend payments for tipping options
 
@@ -73,7 +75,7 @@ Additionally to LNURL we should also support keysend payments. Keysend payments 
 
 Issue: [#792](https://github.com/getAlby/lightning-browser-extension/issues/792) 
 
-Payout: 250k sat
+Payout: 250k sats
 
 **Bounty patrons**: anonymous
 
@@ -86,7 +88,7 @@ This is basically a simple app that copies some files and generates a browser sp
 
 Issue: ping us if you're interested in working on this.
 
-Payout: 250k sat
+Payout: 250k sats
 
 **Bounty patrons**: anonymous
 
@@ -97,7 +99,7 @@ Similar to the [tipping feature on Twitter and Vimeo](https://github.com/getAlby
 
 Issue: #[476](https://github.com/getAlby/lightning-browser-extension/issues/476)
 
-Payout: 40k sat
+Payout: 40k sats
 
 **Bounty patrons**: [Einundzwanzig Community](https://einundzwanzig.space/) (40k sat).
 
@@ -122,7 +124,7 @@ Here are a few ideas:
 * How to connect your Podverse podcast player to your Alby account
 * How to enable Value 4 Value payments for your website
 
-Payout: 40k sat 
+Payout: 40k sats 
 
 **Bounty patrons**: [Einundzwanzig Community](https://einundzwanzig.space/) (160k sat).
 
@@ -140,7 +142,7 @@ We would appreciate your contribution a lot! 🙏
 Description: Alby now supports keysend payments and this means we can now support podcast value4value payments. The [podcastindex.org](https://podcastindex.org/) has a nice web app and player to show podcast details and play the episodes. Example page: [Einundzwanzig](https://podcastindex.org/podcast/185230)
 We could add "boost" buttons to allow users to send payments while listening to the episode or simple to send sats to each of the listed recipients. This should be simple [keysend payments](https://github.com/joule-labs/webln/pull/42) to the node keys that the podcastindex already shows.
 
-Payout: 200k sat
+Payout: 200k sats
 
 **Bounty patrons**: [Einundzwanzig Community](https://einundzwanzig.space/) (100k sat) - anonymous (100k sat)
 
@@ -150,7 +152,7 @@ Description: Similar to the [tipping feature on Twitter or Vimeo](https://github
 
 Issue: #[596](https://github.com/getAlby/lightning-browser-extension/issues/596)
 
-Payout: 40k sat
+Payout: 40k sats
 
 **Bounty patrons**: [Einundzwanzig Community](https://einundzwanzig.space/) (40k sat).
 
@@ -159,7 +161,7 @@ Payout: 40k sat
 
 Description: "[Medium](https://medium.com/) is a place to write, read, and connect". Similar to the [tipping feature on Twitter or Vimeo](https://github.com/getAlby/lightning-browser-extension/blob/master/src/extension/content-script/batteries/VimeoVideo.ts) Alby should support tipping of articles and profiles on [Medium.com](https://medium.com/). Alby can extract lightning address details from the article and author profile
 
-Payout: 40k sat
+Payout: 40k sats
 
 
 **Bounty patrons**: [Einundzwanzig Community](https://einundzwanzig.space/) (40k sat).
@@ -170,6 +172,6 @@ Description: Alby currently is hyperbitcoinized and only displays amounts in Sat
 
 Issue: [#597](https://github.com/getAlby/lightning-browser-extension/issues/597)
 
-Payout: 300k sat
+Payout: 300k sats
 
 **Bounty patrons**: [Einundzwanzig Community](https://einundzwanzig.space/) (250k sat) - anonymous (50k sat)
