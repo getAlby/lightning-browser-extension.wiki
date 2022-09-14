@@ -37,6 +37,12 @@ Similar to [Rene's widget](https://widgets.twentyuno.net/). This can be a Boost 
 
 Payout: 75k sat
 
+## Value 4 Value webplayer with boost and sats streaming option
+
+Description: [Many podcasts](https://podcastindex.org/podcast/value4value) integrate lightning based Value 4 Value payments that allow listeners (with a player that supports it) to stream payments and send [boostagrams](https://github.com/lightning/blips/blob/master/blip-0010.md) to the podcaster. All this based on  open standards. This bounty is to integrate the [WebLN](https://www.webln.guide) JavaScript interface into a web audio player that allows podcasters to embed their episodes on their websites and listeners to send boosts from the web.
+See for example the player on [nodesignal.space](https://nodesignal.space/2022/09/11/nodesignal-talk-e46-starbackr-mit-egge/). 
+As player could be used [amplitudejs](https://521dimensions.com/open-source/amplitudejs) or [howlerjs](https://howlerjs.com/) for example.
+
 
 ## Integrate Lightning payments in a music player
 
