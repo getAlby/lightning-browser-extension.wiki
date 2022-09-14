@@ -44,7 +44,7 @@ Description: [Many podcasts](https://podcastindex.org/podcast/value4value) integ
 See for example the player on [nodesignal.space](https://nodesignal.space/2022/09/11/nodesignal-talk-e46-starbackr-mit-egge/). 
 As player could be used: [shikwasa](https://shikwasa.js.org/) or [amplitudejs](https://521dimensions.com/open-source/amplitudejs) or [howlerjs](https://howlerjs.com/) for example.
 
-Payout: 75k sats
+Payout: 175k sats
 
 ## Integrate Lightning payments in a music player
 
