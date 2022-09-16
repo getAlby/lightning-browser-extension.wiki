@@ -52,7 +52,7 @@ Payout: 175k sats
 
 ## Integrate Lightning payments in a music player
 
-Use the Alby OAuth Wallet API to allow users to stream payments from one of the open source music players to the artists.
+Use the [Alby OAuth Wallet API](https://guides.getalby.com/alby-wallet-api/reference/getting-started) to allow users to stream payments from one of the open source music players to the artists.
 
 This bounty needs some research first and we need to check what is possible and then integrate the Alby OAuth API into the players. 
 For example: an idea is to extract lightning payment details (as Alby currently already does) from YouTube channels and videos and allow the [YouTube-Music player app](https://github.com/steve228uk/YouTube-Music) or [Nuclear player](https://nuclear.js.org/)
