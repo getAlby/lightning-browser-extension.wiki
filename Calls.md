@@ -1,4 +1,5 @@
-Going forward community calls happen every Monday at 2pm UTC. 
+## Going forward 
+Community calls happen every Thursday at 1pm UTC. 
 * Check out the [meeting notes](https://docs.google.com/document/d/1pzdoJ8V5M37Xu85CPkdaPEgfWYdL5BeisVE0-dzR0oY/edit?usp=sharing)
 * Dial in [here](https://meet.fulmo.org/AlbyCommunityCall)
 
