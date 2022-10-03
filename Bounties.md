@@ -29,9 +29,9 @@ Think about creating a concept first. A concept can help to align before any dev
 
 Description: PeerTube is a free and open-source, decentralized, federated video platform. For example [BitcoinTV](https://bitcointv.com/) uses peer-tube to provide their great service. Alby already supports tipping to Lightning Addresses on Twitter, YouTube and BitcoinTV. But a native integration of Lightning payments into peer-tube instances would allow much more functionalities for visitors and creators. You can think of a Wordpress widget for accepting Lightning payments but for video platforms running on peer-tube.
 
-Payout: 350k sats
+Payout: 400k sats
 
-**Bounty patrons**: [Einundzwanzig Community](https://einundzwanzig.space/) (250k sat) - anonymous (100k sat)
+**Bounty patrons**: [Einundzwanzig Community](https://einundzwanzig.space/) (300k sat) - anonymous (100k sat)
 
 
 ## Create a WebLN boost widget
