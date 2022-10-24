@@ -7,6 +7,7 @@
 * [How to find high priority issues?](#how-to-find-high-priority-issues)
 * [How to create your first GH issue?](#how-to-find-high-priority-issues)
 * [How to vote on GH issues?](#how-to-vote-on-gh-issues)
+* [What are Alby Brand Guidelines?](#Alby-Brand-Guidelines)
 
 -------
 
@@ -70,3 +71,34 @@ On Github, anyone can sort issues with most [👍 ](https://emojipedia.org/thumb
 Go to [feedback.getalby.com](https://feedback.getalby.com/) and upvote pressing issues.
 
 ----------
+
+## Alby Brand Guidelines
+Please follow the guidelines when creating assets for Alby. If you have any questions, please contact our designer who will accommodate you.
+
+- Use of Alby logo
+- Use of Alby colours
+- Use of Alby colours
+
+----------------
+
+- Use of Alby logo
+
+Alby logo should be used with a white outline when on dark background. Find [Figma file here](https://www.figma.com/file/mks0rtoeJS8cj1OXxwAaoH/Extension-Iconset?node-id=4%3A885)
+
+![Imagery and Visuals](https://user-images.githubusercontent.com/35034985/197467357-417e71a9-6a93-4bab-999a-d8ee7bff6dc9.png)
+
+
+- Use of Alby colours
+
+Use these colours when creating assets for Alby. Link to [Figma](https://www.figma.com/file/zbe0NyP5HKN5u0SdOcTSdv/Design-Foundations?node-id=93%3A172)
+![colors](https://user-images.githubusercontent.com/35034985/197465958-0bafbc2b-9a4d-4157-aadc-6eb7c3d5530c.png)
+
+- Use of type
+
+
+Alby uses open-source Inter font. Find, learn & download font [here](https://rsms.me/inter/)
+All variations of this font are acceptable in creating design assets. However, we have a guide [here](https://www.figma.com/file/zbe0NyP5HKN5u0SdOcTSdv/Design-Foundations?node-id=35%3A42)
+
+![Typography](https://user-images.githubusercontent.com/35034985/197468128-915c4368-0867-4747-9f82-5846fda9f31b.png)
+
+No additional colours should be used in the creation of assets for Alby.
