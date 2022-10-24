@@ -74,7 +74,7 @@ password: getalby (all 3 nodes)
 
 To connect using `Commando`
 
-`032e2444c5bb14c5eb2bf8ebdfd102c162609956aa995b7c7d373ca378deedb5c7@46.101.69.118:9735`
+`032e2444c5bb14c5eb2bf8ebdfd102c162609956aa995b7c7d373ca378deedb5c7@143.244.206.7:9735`
 
 Admin Rune: `_ZbYJ-qlyDn0k4rnRzZQzuY3wSG1dJNLaTvfQFrs44c9Mg==`
 
