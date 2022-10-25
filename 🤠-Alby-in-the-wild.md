@@ -7,9 +7,6 @@
 * https://getalby.com (login)
 * https://webln.twentyuno.net (login)
 
-## LNURL
-* https://legends.lnbits.com (use plugins `LNURLp` or `LNURLw` to create LNURLs)
-
 ## Batteries
 ### Youtube
  - [Monvol](https://www.youtube.com/channel/UCchpegIGpxDNG53ONf21pIQ)
@@ -20,3 +17,4 @@
 
 ## Tools for testing
 * https://lnurl.fiatjaf.com/codec (LNURL encoder / decoder)
+* https://legends.lnbits.com (use plugins `LNURLp` or `LNURLw` to create LNURLs)
