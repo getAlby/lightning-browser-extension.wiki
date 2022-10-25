@@ -3,6 +3,10 @@
 * https://webln.twentyuno.net
 * https://codepen.io/getalby
 
+### WebLN.lnurl()
+* https://getalby.com (login)
+* https://webln.twentyuno.net (login)
+
 ## LNURL
 * https://legends.lnbits.com (use plugins `LNURLp` or `LNURLw` to create LNURLs)
 
