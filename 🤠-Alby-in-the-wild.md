@@ -5,7 +5,6 @@
 
 ## LNURL
 * https://legends.lnbits.com (use plugins `LNURLp` or `LNURLw` to create LNURLs)
-* https://lnurl.fiatjaf.com/codec (LNURL encoder / decoder)
 
 ## Batteries
 ### Youtube
@@ -14,3 +13,6 @@
 ### Meta tag
 * https://www.blocktrainer.de
 * https://nodesignal.space
+
+## Tools for testing
+* https://lnurl.fiatjaf.com/codec (LNURL encoder / decoder)
