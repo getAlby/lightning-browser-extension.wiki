@@ -10,5 +10,5 @@
   - [[Structuring Transaction Metadata Using Schema.org Specifications]]
 - [[Open Source Design]]
 - [[Test Setup]]
-  - [[%F0%9F%A4%A0-Alby-in-the-wild]]
+  - [[🤠 Alby in the wild]]
 
