@@ -79,7 +79,9 @@ To connect using `Commando`
 ```
 
 **Public key**  
-`032e2444c5bb14c5eb2bf8ebdfd102c162609956aa995b7c7d373ca378deedb5c7`
+```
+032e2444c5bb14c5eb2bf8ebdfd102c162609956aa995b7c7d373ca378deedb5c7
+```
 
 **Rune**  
 ```
