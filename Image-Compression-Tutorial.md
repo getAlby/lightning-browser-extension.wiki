@@ -1,4 +1,3 @@
-# Image Compression Tutorial
 + in order to keep the extension size small, it's best practice to compress newly added images (PNG, JPEG, SVG).
 + previous PRs: https://github.com/getAlby/lightning-browser-extension/pull/1827 and https://github.com/getAlby/lightning-browser-extension/pull/1834
 
