@@ -3,7 +3,7 @@
 
 ## Recommended Workflow
 1. Check the image file's format. SVG should be used wherever we can.
-  a. Make sure it's a real SVG file by looking at its source (SVGs can contain embedded JPEGs).
+  + Make sure it's a real SVG file by looking at its source (SVGs can contain embedded JPEGs).
 2. For raster images (i.e. non-SVGs), check the image file's resolution. Can it be downsampled or do we really need a 2,000 x 2,000px logo?
 3. Compress all PNGs and JPEGs with ImageOptim.
 4. Compress larger PNGs (> 30kB) with [tinypng.com](https://tinypng.com) and then ImageOptim.
