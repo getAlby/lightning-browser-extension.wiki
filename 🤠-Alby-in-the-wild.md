@@ -24,6 +24,7 @@
 ### Meta tag
 * https://www.blocktrainer.de
 * https://nodesignal.space
+* https://www.jan-koegel.de
 
 ## Tools for testing
 * https://lnurl.fiatjaf.com/codec (LNURL encoder / decoder)
