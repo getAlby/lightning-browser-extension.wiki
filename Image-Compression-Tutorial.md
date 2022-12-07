@@ -35,7 +35,8 @@
   + usually there will be slight or very noticeable geometry changes. Gaps might appear or shapes can be altered. Only very simple SVGs have no changes when the sliders are all the way to the left.
 + increase the "number precision" slider to the right. Step by step until no changes to the original appear anymore, or the changes are so minimal that they won't matter for your purposes (e.g. if the image is shown at only very small sizes):
   1. Number precision 0: changed geometry:
-    ![](images/svgomg-example-01.png)
+    ![](images/svgomg-example-01.png)  
+    ![](images/svgomg-geometry.gif)
   2. Number precision 1: with gaps:
     ![](images/svgomg-example-02.png)
   3. Number precision 2: all good now:
