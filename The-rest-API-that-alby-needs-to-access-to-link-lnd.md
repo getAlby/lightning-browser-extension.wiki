@@ -22,7 +22,10 @@ The lnd rest api that the alby needs to access for normal operation are as follo
     '/v1/channels',
     '/v1/peers',
     '/v1/verifymessage',
-    '/v1/channels/transactions/route'
+    '/v1/channels/transactions/route',
+    "/v1/channels/transactions",
+    "/v1/signmessage",
+    "/v2/wallet/address/next"
   ],
   DELETE: [ '/v1/peers/${pub_key}' ]
 }
@@ -50,5 +53,16 @@ Remove the parameter and only retain the url. Simplify it as follows
   '/v1/verifymessage',
   '/v1/channels/transactions/route',
   '/v1/payreq/'
+  '/v1/verifymessage',
+  '/v1/channels/transactions/route',
+  "/v1/channels/transactions",
+  "/v1/signmessage",
+  "/v2/wallet/address/next"
 ]
 ```
+
+
+
+
+
+
