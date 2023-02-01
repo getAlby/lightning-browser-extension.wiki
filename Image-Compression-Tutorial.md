@@ -5,9 +5,9 @@
 1. Check the image file's format. SVG should be used wherever we can.
     + Make sure it's a real SVG file by looking at its source (SVGs can contain embedded JPEGs or PNGs - example: `<image ... xlink:href="data:image/png;base64,iVBORw0KGgoA...`).
 2. For raster images (i.e. non-SVGs), check the image file's resolution. Can it be downsampled or do we really need a 2,000 x 2,000px logo?
-3. Compress all PNGs and JPEGs with ImageOptim.
-4. Compress larger PNGs (> 30kB) with [tinypng.com](https://tinypng.com) and then ImageOptim.
-5. Compress SVGs with [SVGOMG](https://jakearchibald.github.io/svgomg/) (see detailed instructions below).
+3. Compress all PNGs and JPEGs with [ImageOptim](#imageoptim).
+4. Compress larger PNGs (> 30kB) with [tinypng.com](https://tinypng.com) and then [ImageOptim](#imageoptim).
+5. Compress SVGs with [SVGOMG](#svgomg).
 6. Carefully compare the compressed files with their originals, e.g. in Preview or your browser. Github's pull request pages also offer a good interface for this but if you can, don't commit large originals in the first place so the repo doesn't get blown out of proportion.
 
 ## ImageOptim
