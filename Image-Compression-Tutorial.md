@@ -11,24 +11,29 @@
       
 ## 2. Compress the image
 
-2.a Compressing SVGs
+### 2.a Compressing SVGs
     + check that the SVG file is not a **fake SVG** that only wraps a JPEG or PNG file.
       + Fake SVGs can be spotted by their unusually large size. E.g. when most SVGs are 3-10kB but one is 40-300kB.
       + Open suspected fake SVGs in a text editor and check for something like `<image ... xlink:href="data:image/png;base64,iVBORw0KGgoA...`, which means it's a fake SVG.
       + Fake SVGs should be replaced with a real SVG or converted to PNG/JPEG. You can copy the full `data:...` string and enter it in your browser's URL bar. Then save the PNG/JPEG with `File > Save Page as...`.
     + Compress SVGs with [SVGOMG](#svgomg).
 
-2.b Compressing JPEGs and PNGs
+### 2.b Compressing JPEGs and PNGs
   + **check the image file's resolution**. Can it be downsampled or do we really need a 2,000 x 2,000px logo?
     + to find out the desired resolution, inspect the DOM element's size and **multiply it by 2** (since CSS pixels shown in the inspector don't correspond to image pixels on modern high-resolution displays):
 
       <img width="556" alt="image" src="https://user-images.githubusercontent.com/100707419/218064886-8bd2bc7f-5fc7-4ec5-8001-a736d39ca972.png">
     + Here the PNG should be 134px * 2 x 60px * 2 = **268px x 120px** large.
 
-3. Compress all PNGs and JPEGs with [ImageOptim](#imageoptim).
-4. Compress larger PNGs (> 30kB) with [tinypng.com](https://tinypng.com) and then [ImageOptim](#imageoptim).
-5. Compress SVGs with [SVGOMG](#svgomg).
-6. Carefully compare the compressed files with their originals, e.g. in Preview or your browser. Github's pull request pages also offer a good interface for this but if you can, don't commit large originals in the first place so the repo doesn't get blown out of proportion.
+#### Compressing PNGs
++ first compress the PNG with [tinypng (➡️ instructions)](#tinypng).
++ then compress it with [ImageOptim (➡️ instructions)](#imageoptim).
+
+#### Compressing JPEGs
++ compress JPEGs with [ImageOptim](#imageoptim).
+
+## 3. Check results
++ carefully compare the compressed files with their originals, e.g. in an image viewer or your browser. Github's pull request pages also offer a good interface for this but if you can, don't commit large originals in the first place so the repo doesn't get blown out of proportion.
 
 ## ImageOptim
 + if you're on a Mac, you can download [ImageOptim](https://imageoptim.com/mac) to compress PNGs (**lossless**) and JPEGs (slightly lossy).
@@ -38,14 +43,12 @@
   3. ![](images/imageoptim-settings-03.png)
 + JFYI:
   + ImageOptim replaces files that you drag into it. Make sure to only feed it copies or files under git version control so you don't lose the uncompressed originals.
-+ compare files with originals via Preview, browser, or Github PR page.
 
 ## tinypng.com
-+ drag and drop diles into it
++ drag and drop files into it
 + check compression rate
 + download files
-+ compress images with ImageOptim, which usually saves a few more bytes.
-+ compare files with originals via Preview, browser, or Github PR page.
++ also compress images with [ImageOptim](#imageoptim), which usually saves a few more bytes.
 
 ## SVGOMG
 + [jakearchibald.github.io/svgomg](https://jakearchibald.github.io/svgomg)
