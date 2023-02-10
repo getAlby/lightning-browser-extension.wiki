@@ -35,7 +35,7 @@
 
 #### Compressing PNGs
 + first compress the PNG with [tinypng (➡️ instructions)](#tinypng).
-+ then compress it with [ImageOptim (➡️ instructions)](#imageoptim).
++ then compress it with [ImageOptim (➡️ instructions)](#imageoptim). Skip this step if you cannot run ImageOptim. TinyPNG is the more important compression.
 
 #### Compressing JPEGs
 + compress JPEGs with [ImageOptim](#imageoptim).
