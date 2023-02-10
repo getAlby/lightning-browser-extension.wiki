@@ -1,10 +1,31 @@
-+ in order to keep the extension size small, it's best practice to compress newly added images (PNG, JPEG, SVG).
-+ previous PRs: https://github.com/getAlby/lightning-browser-extension/pull/1827 and https://github.com/getAlby/lightning-browser-extension/pull/1834
+## Why
++ In order to keep the extension size small and reduce loading times, we need to compress image files.
 
 ## Recommended Workflow
-1. Check the image file's format. SVG should be used wherever we can.
-    + Make sure it's a real SVG file by looking at its source (SVGs can contain embedded JPEGs or PNGs - example: `<image ... xlink:href="data:image/png;base64,iVBORw0KGgoA...`).
-2. For raster images (i.e. non-SVGs), check the image file's resolution. Can it be downsampled or do we really need a 2,000 x 2,000px logo?
+
+1. Make sure you're using the right image format
+  + is it a photo or a regular shape?
+    + photo: <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a0/John_Rambo.jpg/440px-John_Rambo.jpg" width="100" alt="Rambo photo">
+    + regular shape: ![Rambo logo](https://upload.wikimedia.org/wikipedia/commons/2/29/Rambo1-logo.svg)
+  + use **JPEG** for photos.
+  + use **SVG** for regular shapes. SVGs are smaller than PNGs and can be infinitely scaled without losing quality.
+  + use **PNG** for regular shapes we cannot get as SVGs.
+      
+2. Compress the image
+2.a Compressing SVGs
+    + check that the SVG file is not a **fake SVG** that only wraps a JPEG or PNG file.
+      + Fake SVGs can be spotted by their unusually large size. E.g. when most SVGs are 3-10kB but one is 40-300kB.
+      + Open suspected fake SVGs in a text editor and check for something like `<image ... xlink:href="data:image/png;base64,iVBORw0KGgoA...`, which means it's a fake SVG.
+      + Fake SVGs should be replaced with a real SVG or converted to PNG/JPEG. You can copy the full `data:...` string and enter it in your browser's URL bar. Then save the PNG/JPEG with `File > Save Page as...`.
+    + Compress SVGs with [SVGOMG](#svgomg).
+
+2.b Compressing JPEGs and PNGs
+  + **check the image file's resolution**. Can it be downsampled or do we really need a 2,000 x 2,000px logo?
+    + to find out the desired resolution, inspect the DOM element's size and **multiply it by 2** (since CSS pixels shown in the inspector don't correspond to image pixels on modern high-resolution displays):
+
+      <img width="556" alt="image" src="https://user-images.githubusercontent.com/100707419/218064886-8bd2bc7f-5fc7-4ec5-8001-a736d39ca972.png">
+    + Here the PNG should be 134px * 2 x 60px * 2 = **268px x 120px** large.
+
 3. Compress all PNGs and JPEGs with [ImageOptim](#imageoptim).
 4. Compress larger PNGs (> 30kB) with [tinypng.com](https://tinypng.com) and then [ImageOptim](#imageoptim).
 5. Compress SVGs with [SVGOMG](#svgomg).
