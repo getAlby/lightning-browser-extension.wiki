@@ -45,6 +45,7 @@
   + ImageOptim replaces files that you drag into it. Make sure to only feed it copies or files under git version control so you don't lose the uncompressed originals.
 
 ## tinypng.com
++ [tinypng.com](https://tinypng.com)
 + drag and drop files into it
 + check compression rate
 + download files
