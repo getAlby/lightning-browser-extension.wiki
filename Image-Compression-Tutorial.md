@@ -12,15 +12,15 @@
 ## 2. Compress the image
 
 ### 2.a Compressing SVGs
-    + check that the SVG file is not a **fake SVG** that only wraps a JPEG or PNG file.
-      + Fake SVGs can be spotted by their unusually large size. E.g. when most SVGs are 3-10kB but one is 40-300kB.
-      + Open suspected fake SVGs in a text editor and check for something like `<image ... xlink:href="data:image/png;base64,iVBORw0KGgoA...`, which means it's a fake SVG.
-      + Fake SVGs should be replaced with a real SVG or converted to PNG/JPEG. You can copy the full `data:...` string and enter it in your browser's URL bar. Then save the PNG/JPEG with `File > Save Page as...`.
-    + Compress SVGs with [SVGOMG](#svgomg).
++ check that the SVG file is not a **fake SVG** that only wraps a JPEG or PNG file.
+  + Fake SVGs can be spotted by their unusually large size. E.g. when most SVGs are 3-10kB but one is 40-300kB.
+  + Open suspected fake SVGs in a text editor and check for something like `<image ... xlink:href="data:image/png;base64,iVBORw0KGgoA...`, which means it's a fake SVG.
+  + Fake SVGs should be replaced with a real SVG or converted to PNG/JPEG. You can copy the full `data:...` string and enter it in your browser's URL bar. Then save the PNG/JPEG with `File > Save Page as...`.
++ Compress SVGs with [SVGOMG](#svgomg).
 
 ### 2.b Compressing JPEGs and PNGs
-  + **check the image file's resolution**. Can it be downsampled or do we really need a 2,000 x 2,000px logo?
-    + to find out the desired resolution, inspect the DOM element's size and **multiply it by 2** (since CSS pixels shown in the inspector don't correspond to image pixels on modern high-resolution displays):
++ **check the image file's resolution**. Can it be downsampled or do we really need a 2,000 x 2,000px logo?
+  + to find out the desired resolution, inspect the DOM element's size and **multiply it by 2** (since CSS pixels shown in the inspector don't correspond to image pixels on modern high-resolution displays):
 
       <img width="556" alt="image" src="https://user-images.githubusercontent.com/100707419/218064886-8bd2bc7f-5fc7-4ec5-8001-a736d39ca972.png">
     + Here the PNG should be 134px * 2 x 60px * 2 = **268px x 120px** large.
