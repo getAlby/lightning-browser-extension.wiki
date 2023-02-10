@@ -3,7 +3,7 @@
 
 ## Recommended Workflow
 
-1. Make sure you're using the right image format
+## 1. Make sure you're using the right image format
   + is it a photo or a regular shape?
     + photo: <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a0/John_Rambo.jpg/440px-John_Rambo.jpg" width="100" alt="Rambo photo">
     + regular shape: ![Rambo logo](https://upload.wikimedia.org/wikipedia/commons/2/29/Rambo1-logo.svg)
@@ -11,7 +11,8 @@
   + use **SVG** for regular shapes. SVGs are smaller than PNGs and can be infinitely scaled without losing quality.
   + use **PNG** for regular shapes we cannot get as SVGs.
       
-2. Compress the image
+## 2. Compress the image
+
 2.a Compressing SVGs
     + check that the SVG file is not a **fake SVG** that only wraps a JPEG or PNG file.
       + Fake SVGs can be spotted by their unusually large size. E.g. when most SVGs are 3-10kB but one is 40-300kB.
