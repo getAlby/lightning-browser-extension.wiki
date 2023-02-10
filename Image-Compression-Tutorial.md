@@ -1,6 +1,14 @@
 ## Why
 + In order to keep the extension size small and reduce loading times, we need to compress image files.
 
+## ToC
++ [1. Make sure you're using the right image format](#1-make-sure-youre-using-the-right-image-format)
++ [2. Compress the image](#2-compress-the-image)
++ [3. Check results](#3-check-results)
++ [Instructions for ImageOptim](#imageoptim)
++ [Instructions for TinyPNG.com](#tinypngcom)
++ [Instructions for SVGOMG](#svgomg)
+
 ## 1. Make sure you're using the right image format
   + is it a photo or a regular shape?
     + photo: <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a0/John_Rambo.jpg/440px-John_Rambo.jpg" width="100" alt="Rambo photo">
@@ -34,6 +42,8 @@
 
 ## 3. Check results
 + carefully compare the compressed files with their originals, e.g. in an image viewer or your browser. Github's pull request pages also offer a good interface for this but if you can, don't commit large originals in the first place so the repo doesn't get blown out of proportion.
+
+---
 
 ## ImageOptim
 + if you're on a Mac, you can download [ImageOptim](https://imageoptim.com/mac) to compress PNGs (**lossless**) and JPEGs (slightly lossy).
