@@ -1,8 +1,6 @@
 ## Why
 + In order to keep the extension size small and reduce loading times, we need to compress image files.
 
-## Recommended Workflow
-
 ## 1. Make sure you're using the right image format
   + is it a photo or a regular shape?
     + photo: <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a0/John_Rambo.jpg/440px-John_Rambo.jpg" width="100" alt="Rambo photo">
