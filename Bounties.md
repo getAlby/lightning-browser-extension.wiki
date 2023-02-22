@@ -102,7 +102,9 @@ Payout: 40k sats
 
 Description: Contribute to the translation of Alby into your language. See [here for details](https://github.com/getAlby/lightning-browser-extension/blob/master/doc/CONTRIBUTION.md#translations) 
 
-We probably pay out this Bounty based on the amount of translation keys translated. 
+We pay out this bounty based on the number of strings translated. 
+
+Payout: 80k sats for the translation of all strings into one language.
 
 
 ## Guides and video guides
