@@ -13,7 +13,7 @@
 
 **Links:**
 
-[🐝 Current Alby Design](https://www.figma.com/file/xwGXHxW4FWpV03Tt37atZv/Extension-1.10.0?node-id=9%3A2376) 
+[🐝 Current Alby Extension Design](https://www.figma.com/file/O49NS4o3IjWwmHvFLncTy6/Alby-Extension-Master-Design?node-id=0-1&t=z2grV6kOAqxxjKyg-0) 
 
 [🔨 Graphic assets and design system](https://www.figma.com/team_invite/redeem/uiR3PCnaGIptT74gq5gcC7)
 
@@ -31,7 +31,7 @@ At Alby we are committed to bring Bitcoin payments to the web with in-browser pa
 
 Anyone can join and start contributing to the adoption of bitcoin as a means of payment. We use Bitcoin Design principles in our design process. Open Design is at the core of our design process. Open design is about global collaboration that balances the free exchange of design information, the independence of individual designers and the collective power of collaboration. If you want to know more about the [open design principles](https://bitcoin.design/guide/getting-started/open-design/), [Bitcoin technology](https://bitcoin.design/guide/getting-started/technology-primer/) and [more](https://bitcoin.design/guide/)
 
-As a designer you can view our [latest design files in Figma](https://www.figma.com/file/xwGXHxW4FWpV03Tt37atZv/Extension-1.10.0) and find Github issues 
+As a designer you can view our [latest design files in Figma](https://www.figma.com/file/O49NS4o3IjWwmHvFLncTy6/Alby-Extension-Master-Design?node-id=0-1&t=z2grV6kOAqxxjKyg-0) and find Github issues 
 
 Explorations will be made in the working files, and merged into the main file once consensus is reached.
 
@@ -81,21 +81,21 @@ Please follow the guidelines when creating assets for Alby. If you have any ques
 
 # Use of Alby logo
 
-Alby logo should be used with a white outline when on dark background. Find [Figma file here](https://www.figma.com/file/mks0rtoeJS8cj1OXxwAaoH/Extension-Iconset?node-id=4%3A885)
+Alby logo should be used with a white outline when on dark background. Find [Figma file here](https://www.figma.com/file/LP96uJXiN2ULQuHyfKaklF/Design-System-WORK-IN-PROGRESS?node-id=172-5403)
 
 ![Imagery and Visuals](https://user-images.githubusercontent.com/35034985/197467357-417e71a9-6a93-4bab-999a-d8ee7bff6dc9.png)
 
 
 # Use of Alby colours
 
-Use these colours when creating assets for Alby. Link to [Figma](https://www.figma.com/file/zbe0NyP5HKN5u0SdOcTSdv/Design-Foundations?node-id=93%3A172)
+Use these colours when creating assets for Alby. Link to [Figma](https://www.figma.com/file/LP96uJXiN2ULQuHyfKaklF/Design-System-WORK-IN-PROGRESS?node-id=32-8225)
 ![colors](https://user-images.githubusercontent.com/35034985/197465958-0bafbc2b-9a4d-4157-aadc-6eb7c3d5530c.png)
 
 # Use of type
 
 
 Alby uses open-source Inter font. Find, learn & download font [here](https://rsms.me/inter/)
-All variations of this font are acceptable in creating design assets. However, we have a guide [here](https://www.figma.com/file/zbe0NyP5HKN5u0SdOcTSdv/Design-Foundations?node-id=35%3A42)
+All variations of this font are acceptable in creating design assets. However, we have a guide [here](https://www.figma.com/file/LP96uJXiN2ULQuHyfKaklF/Design-System-WORK-IN-PROGRESS?node-id=19-8099)
 
 ![Typography](https://user-images.githubusercontent.com/35034985/197468128-915c4368-0867-4747-9f82-5846fda9f31b.png)
 
