@@ -15,6 +15,7 @@
     + regular shape: ![Rambo logo](https://upload.wikimedia.org/wikipedia/commons/2/29/Rambo1-logo.svg)
   + use **JPEG** for photos.
   + use **SVG** for regular shapes. SVGs are smaller than PNGs and can be infinitely scaled without losing quality.
+    + SVGs with lots of details and effects, such as drop shadows, can be larger than PNGs. Make sure to compare the PNG file size to the transport-compressed SVG file size (gzip, or on our server even [Brotli](https://en.wikipedia.org/wiki/Brotli)). SVGOMG shows gzip-compressed SVG file sizes by default.
   + use **PNG** for regular shapes we cannot get as SVGs.
       
 ## 2. Compress the image
