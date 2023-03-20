@@ -67,7 +67,7 @@ You can copy one of those files and iterate there in your copied version. Howeve
 2. Open you're newly created **Design System & Components Library (copy)** and publish it as a library. The process may take up some time
 3. Open you're newly created **Alby Extension Master Design (copy)**, go to libraries
 4. Under "Libraries published in this file" find "Design System & Components Library" and click on the arrow on the right side
-5. From "Choose library" dropdown, choose your newly published library: Design System & Components Library (copy)
+5. Click "Swap library" and from "Choose library" dropdown choose your newly published library: Design System & Components Library (copy)
 6. Now click "Swap library". The process may take up several minutes
 
 __________
