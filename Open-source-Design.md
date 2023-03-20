@@ -13,9 +13,9 @@
 
 **Links:**
 
-[🐝 Current Alby Extension Design](https://www.figma.com/file/O49NS4o3IjWwmHvFLncTy6/Alby-Extension-Master-Design?node-id=0-1&t=z2grV6kOAqxxjKyg-0) 
+[🐝 Alby Extension Master Design](https://www.figma.com/file/O49NS4o3IjWwmHvFLncTy6/Alby-Extension-Master-Design?node-id=0%3A1&t=a2QQqdo13zF7H6XW-1) 
 
-[🔨 Graphic assets and design system](https://www.figma.com/team_invite/redeem/uiR3PCnaGIptT74gq5gcC7)
+[🔨 Design system and components library](https://www.figma.com/file/LP96uJXiN2ULQuHyfKaklF/Design-System-%26-Components-Library?node-id=167%3A5400&t=dVwnbrJhDZ1z3lzf-1)
 
 ------------
 
@@ -49,6 +49,26 @@ Explorations will be made in the working files, and merged into the main file on
 1. Design before development in a closed time frame
 1. Break up design into multiple (dev-) issues
 1. Keep loop during all steps (UI/UX/dev/user-feedback)
+
+
+__________
+
+## How to use iterate with Alby Figma files?
+
+Alby Extensions design is based on two Figma files:
+- [🔨 Design system and components library](https://www.figma.com/file/LP96uJXiN2ULQuHyfKaklF/Design-System-%26-Components-Library?node-id=167%3A5400&t=dVwnbrJhDZ1z3lzf-1)
+- [🐝 Alby Extension Master Design](https://www.figma.com/file/O49NS4o3IjWwmHvFLncTy6/Alby-Extension-Master-Design?node-id=0%3A1&t=a2QQqdo13zF7H6XW-1)
+
+Master Design file is built with components from Design system and components library. That means that any changes or updates to components in the latter, will affect all of the instances of that component in Master Design file.
+
+You can copy one of those files and iterate there in your copied version. However, If you want to use both a copy of master design and a copy of components library as well, there are a few steps to do this:
+
+1. Copy both files to your Drafts or Project.
+2. Open you're newly created **Design System & Components Library (copy)** and publish it as a library. The process may take up some time
+3. Open you're newly created **Alby Extension Master Design (copy)**, go to libraries
+4. Under "Libraries published in this file" find "Design System & Components Library" and click on the arrow on the right side
+5. From "Choose library" dropdown, choose your newly published library: Design System & Components Library (copy)
+6. Now click "Swap library". The process may take up several minutes
 
 __________
 
