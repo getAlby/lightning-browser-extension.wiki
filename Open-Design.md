@@ -2,8 +2,9 @@
 
 **Content:**
 
-* [What is Open-source Design?](#what-is-open-source-design)
+* [What is Open Design?](#what-is-open-source-design)
 * [What is the ✨ Alby Design Process ✨?](#what-is-the--alby-design-process-)
+* [How to iterate with Alby Figma files?](#what-is-the--alby-design-process-)
 * [How to find high priority issues?](#how-to-find-high-priority-issues)
 * [How to create your first GH issue?](#how-to-find-high-priority-issues)
 * [How to vote on GH issues?](#how-to-vote-on-gh-issues)
@@ -19,7 +20,7 @@
 
 ------------
 
-## What is Open-source Design?
+## What is Open Design?
 
 We open all of our files to the design community. Anyone can copy the latest version of Alby, make design changes, and suggest ideas. Contributors are rewarded based on their impact on Alby products.
 
