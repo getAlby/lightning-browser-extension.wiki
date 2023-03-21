@@ -49,8 +49,8 @@ Explorations and iterations by contributors should be made on their copy of Mast
    - in your copy of Alby Extension Master Design or other files
    - or in a new file in 💪 Working files folder
 1. Mockup feedback 
-- Mockup screenshots and link to Figma file should be posted in the issue
-- Mockup feedback meeting can be arranged (with people who should be involved)
+   - Mockup screenshots and link to Figma file should be posted in the issue
+   - Mockup feedback meeting can be arranged (with people who should be involved)
 1. Design handoff before development in a closed time frame
 1. Break up design into multiple (dev-) issues
 1. Keep loop during all steps (UX/UI/dev/user-feedback)
@@ -64,9 +64,11 @@ Alby Extensions design is based on two Figma files:
 - [🐝 Alby Extension Master Design](https://www.figma.com/file/O49NS4o3IjWwmHvFLncTy6/Alby-Extension-Master-Design?node-id=0%3A1&t=a2QQqdo13zF7H6XW-1)
 - [🎨 Design Foundations](https://www.figma.com/file/LP96uJXiN2ULQuHyfKaklF/Design-System-%26-Components-Library?node-id=167%3A5400&t=dVwnbrJhDZ1z3lzf-1)
 
-Master Design file is built with components that you can find within this file. Colour, font and shadow styles used in Master Design can be found in Design Foundations file
+Master Design file is built with components that you can find within this file. Colour, font and shadow styles used in Master Design can be found in Design Foundations file.
 
 You can copy one of those files and iterate there in your copied version. To iterate on Master Design file, copy it and turn on Design Foundations library in your copied file to be able to use defined colour, fonts and shadow styles.
+
+[Watch a short video on how to use Master Design file](https://www.youtube.com/watch?v=Y76HUoaGW_E&feature=youtu.be)
 
 
 __________
@@ -89,12 +91,7 @@ Go to [feedback.getalby.com](https://feedback.getalby.com/) and upvote pressing 
 
 ----------
 
-## Alby Brand Guidelines
-Please follow the guidelines when creating assets for Alby. If you have any questions, please contact our designer who will accommodate you.
-
-- Use of Alby logo
-- Use of colours
-- Use of typography
+# Alby Brand Guidelines
 
 ----------------
 
