@@ -6,7 +6,7 @@
 * [What is the ✨ Alby Design Process ✨?](#what-is-the--alby-design-process-)
 * [How to iterate with Alby Figma files?](#how-to-iterate-with-alby-figma-files)
 * [How to find high priority issues?](#how-to-find-high-priority-issues)
-* [How to create your first GH issue?](#how-to-find-high-priority-issues)
+* [How to create your first GH issue?](#how-to-create-your-first-GH-issue)
 * [How to vote on GH issues?](#how-to-vote-on-gh-issues)
 * [What are Alby Brand Guidelines?](#Alby-Brand-Guidelines)
 
