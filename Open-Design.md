@@ -5,7 +5,7 @@
 * [What is Open Design?](#what-is-open-source-design)
 * [What is the ✨ Alby Design Process ✨?](#what-is-the--alby-design-process-)
 * [How to iterate with Alby Figma files?](#what-is-the--alby-design-process-)
-* [How to find high priority issues?](#how-to-find-high-priority-issues)
+* [How to find high priority issues?](#how-to-iterate-with-alby-figma-files)
 * [How to create your first GH issue?](#how-to-find-high-priority-issues)
 * [How to vote on GH issues?](#how-to-vote-on-gh-issues)
 * [What are Alby Brand Guidelines?](#Alby-Brand-Guidelines)
@@ -16,7 +16,7 @@
 
 [🐝 Alby Extension Master Design](https://www.figma.com/file/O49NS4o3IjWwmHvFLncTy6/Alby-Extension-Master-Design?node-id=0%3A1&t=a2QQqdo13zF7H6XW-1) 
 
-[🎨 Design Foundations](https://www.figma.com/file/LP96uJXiN2ULQuHyfKaklF/Design-System-%26-Components-Library?node-id=167%3A5400&t=dVwnbrJhDZ1z3lzf-1)
+[🎨 Design Foundation](https://www.figma.com/file/LP96uJXiN2ULQuHyfKaklF/Design-System-%26-Components-Library?node-id=167%3A5400&t=dVwnbrJhDZ1z3lzf-1)
 
 ------------
 
@@ -63,7 +63,7 @@ __________
 
 Alby Extensions design is based on two Figma files:
 - [🐝 Alby Extension Master Design](https://www.figma.com/file/O49NS4o3IjWwmHvFLncTy6/Alby-Extension-Master-Design?node-id=0%3A1&t=a2QQqdo13zF7H6XW-1)
-- [🎨 Design Foundations](https://www.figma.com/file/LP96uJXiN2ULQuHyfKaklF/Design-System-%26-Components-Library?node-id=167%3A5400&t=dVwnbrJhDZ1z3lzf-1)
+- [🎨 Design Foundation](https://www.figma.com/file/LP96uJXiN2ULQuHyfKaklF/Design-System-%26-Components-Library?node-id=167%3A5400&t=dVwnbrJhDZ1z3lzf-1)
 
 Master Design file is built with components that you can find within this file. Colour, font and shadow styles used in Master Design can be found in Design Foundations file.
 
