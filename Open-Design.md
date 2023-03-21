@@ -70,6 +70,8 @@ You can copy one of those files and iterate there in your copied version. To ite
 
 [Watch a short video on how to use Master Design file](https://www.youtube.com/watch?v=Y76HUoaGW_E&feature=youtu.be)
 
+https://www.youtube.com/watch?v=Y76HUoaGW_E&feature=youtu.be
+
 
 __________
 
