@@ -8,7 +8,7 @@
 - Making Payment Transactions Smart With Structured Metadata
   - [[Making Payment Transactions Smart With Structured Metadata]]
   - [[Structuring Transaction Metadata Using Schema.org Specifications]]
-- [[Open Source Design]]
+- [[Open Design]]
 - [[Test Setup]]
   - [[🤠 Alby in the wild]]
 - [[Image Compression Tutorial]]
