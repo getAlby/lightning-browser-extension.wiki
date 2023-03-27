@@ -122,7 +122,7 @@ Run this to create an account
 curl -X POST https://lndhub.regtest.getalby.com/create
 ```
 Use the response to create the needed URI.  
-I.e. response looks leek this:
+i.e. response looks like this:
 ```sh
 {"login":"7xg1FoVTOKmac7fguJfr","password":"yiliJGDwqe0jffjcghK3"}
 ```
