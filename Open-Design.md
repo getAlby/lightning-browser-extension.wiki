@@ -33,7 +33,7 @@ At Alby we are committed to bring Bitcoin payments to the web. Alby helps you to
 Anyone can join and start contributing to the adoption of bitcoin as a means of payment. We use Bitcoin Design principles in our design process. Open Design is at the core of our design process. Open design is about global collaboration that balances the free exchange of design information, the independence of individual designers and the collective power of collaboration. If you want to know more about the [open design principles](https://bitcoin.design/guide/getting-started/open-design/), [Bitcoin technology](https://bitcoin.design/guide/getting-started/technology-primer/) and [more](https://bitcoin.design/guide/)
 
 As a designer, you can view our [latest design files in Figma](https://www.figma.com/file/O49NS4o3IjWwmHvFLncTy6/Alby-Extension-Master-Design?node-id=0-1&t=z2grV6kOAqxxjKyg-0), find [Github issues](https://github.com/getAlby/lightning-browser-extension/issues?q=is%3Aissue+is%3Aopen+label%3Adesign-needed) or view current [UX issues on our research repository
-](https://ionized-porcupine-753.notion.site/66ea7e5a5b4945bfa86d0c3c0113c98c?v=8bc2898171604c4689bbf777835cb77d)
+](https://www.notion.so/66ea7e5a5b4945bfa86d0c3c0113c98c?v=ca58574747f2429c9c9c7a41d81e267a&pvs=4)
 Explorations and iterations by contributors should be made on their copy of Master Design file or in a 💪 Working files section on Alby Figma product group. After consensus regarding new designs is reached, files will be merged into the main Master Design file.
 
 ### UX/UI process within the team
