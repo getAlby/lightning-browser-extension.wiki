@@ -101,7 +101,7 @@ Payout: 80k sats for the translation of all strings into one language.
 ## Developer guides and videos
 Description: Alby has useful tools to integrate bitcoin lightning payments into web and mobile apps. Let's write use case specific guides for developers to make it even easier to get started.  
 This bounty is for any guide contributions of any form. This can be for example written or as a video.
-- How to accept lightning payments for my e-commerce website using a Alby lightning address to request a lightning invoice and [Alby tools](https://github.com/getAlby/alby-tools) to verify payments
+- How to accept lightning payments for my e-commerce website using an Alby lightning address to request a lightning invoice and [Alby tools](https://github.com/getAlby/alby-tools) to verify payments
 
 Payout: 80k sats 
 
