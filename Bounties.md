@@ -15,13 +15,13 @@ Think about creating a concept first. A concept can help to align before any dev
 
 ### Currently active bounties
 * [Create a WebLN boost widget](https://github.com/getAlby/lightning-browser-extension/wiki/Bounties#create-a-webln-boost-widget)
-* [Value 4 Value web-player with boost and sats streaming option](https://github.com/getAlby/lightning-browser-extension/wiki/Bounties#value-4-value-web-player-with-boost-and-sats-streaming-option)
 * [Integrate Lightning payments in a music player](https://github.com/getAlby/lightning-browser-extension/wiki/Bounties#integrate-lightning-payments-in-a-music-player)
 * [Add Value 4 Value to a RSS Reader](https://github.com/getAlby/lightning-browser-extension/wiki/Bounties#add-value-4-value-to-a-rss-reader)
 * [Support keysend payments for tipping options](#support-keysend-payments-for-tipping-options)
 * [Linux installer for the Alby companion app](#linux-installer-for-the-alby-companion-app)
 * [Add tipping support on Mastodon instances](#add-tipping-support-for-mastodon-instances)
-* [Guides and Video guides](#guides-and-video-guides)
+* [Developer Guides and Videos](#developer-guides-and-videos)
+* [Guides and Videos for users](#guides-and-video-guides)
 
 
 ## Create a WebLN boost widget
@@ -31,14 +31,6 @@ Similar to [Rene's widget](https://widgets.twentyuno.net/). This can be a Boost 
 
 Payout: 75k sats
 
-
-## Value 4 Value web-player with boost and sats streaming option
-
-Description: [Many podcasts](https://podcastindex.org/podcast/value4value) integrate lightning based Value 4 Value payments that allow listeners (with a player that supports it) to stream payments and send [boostagrams](https://github.com/lightning/blips/blob/master/blip-0010.md) to the podcaster. All this based on  open standards. This bounty is to integrate the [WebLN](https://www.webln.guide) JavaScript interface into a web audio player that allows podcasters to embed their episodes on their websites and listeners to send boosts from the web.
-See for example the player on [nodesignal.space](https://nodesignal.space/2022/09/11/nodesignal-talk-e46-starbackr-mit-egge/). 
-As player could be used: [shikwasa](https://shikwasa.js.org/) or [amplitudejs](https://521dimensions.com/open-source/amplitudejs) or [howlerjs](https://howlerjs.com/) for example.
-
-Payout: 175k sats
 
 ## Integrate Lightning payments in a music player
 
@@ -106,8 +98,14 @@ We pay out this bounty based on the number of strings translated.
 
 Payout: 80k sats for the translation of all strings into one language.
 
+## Developer guides and videos
+Description: Alby has useful tools to integrate bitcoin lightning payments into web and mobile apps. Let's write use case specific guides for developers to make it even easier to get started.  
+This bounty is for any guide contributions of any form. This can be for example written or as a video.
+- How to accept lightning payments for my e-commerce website using a Alby lightning address to request a lightning invoice and [Alby tools](https://github.com/getAlby/alby-tools) to verify payments
 
-## Guides and video guides
+Payout: 80k sats 
+
+## Guides and video guides for users
 
 Description: Our goal should be to make it as easy as possible for new users to get onboarded and learn how to setup and use Alby. For this Alby needs better user guides. 
 This bounty is for any guide contributions of any form. This can be for example written or as a video.
@@ -116,8 +114,7 @@ Here are a few ideas:
 * How to connect Alby to your LND node
 * How to receiving sats for YouTube (or Soundcloud, or ...) channels and videos
 * How to setup your WordPress website to receive lightning payments (paywall or tips)
-* How do podcasting 2.0 Value 4 Value payments work and how are they setup
-* How to connect your Podverse podcast player to your Alby account
+* How do podcasting 2.0 Value 4 Value payments work and how are they set up
 * How to enable Value 4 Value payments for your website
 
 Payout: 40k sats 
@@ -132,6 +129,14 @@ Payout: 40k sats
 We would appreciate your contribution a lot! 🙏
 
 # Past, claimed bounties
+
+## Value 4 Value web-player with boost and sats streaming option
+
+Description: [Many podcasts](https://podcastindex.org/podcast/value4value) integrate lightning based Value 4 Value payments that allow listeners (with a player that supports it) to stream payments and send [boostagrams](https://github.com/lightning/blips/blob/master/blip-0010.md) to the podcaster. All this based on  open standards. This bounty is to integrate the [WebLN](https://www.webln.guide) JavaScript interface into a web audio player that allows podcasters to embed their episodes on their websites and listeners to send boosts from the web.
+See for example the player on [nodesignal.space](https://nodesignal.space/2022/09/11/nodesignal-talk-e46-starbackr-mit-egge/). 
+As player could be used: [shikwasa](https://shikwasa.js.org/) or [amplitudejs](https://521dimensions.com/open-source/amplitudejs) or [howlerjs](https://howlerjs.com/) for example.
+
+Payout: 175k sats
 
 ## Create a Bitcoin Lightning monetization plugin for peer-tube
 
@@ -166,7 +171,6 @@ Payout: 40k sats
 Description: "[Medium](https://medium.com/) is a place to write, read, and connect". Similar to the [tipping feature on Twitter or Vimeo](https://github.com/getAlby/lightning-browser-extension/blob/master/src/extension/content-script/batteries/VimeoVideo.ts) Alby should support tipping of articles and profiles on [Medium.com](https://medium.com/). Alby can extract lightning address details from the article and author profile
 
 Payout: 40k sats
-
 
 **Bounty patrons**: [Einundzwanzig Community](https://einundzwanzig.space/) (40k sat).
 
