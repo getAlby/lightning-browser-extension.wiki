@@ -32,6 +32,7 @@
   + to find out the desired resolution, inspect the DOM element's size and **multiply it by 2** (since CSS pixels shown in the inspector don't correspond to image pixels on modern high-resolution displays):
 
       <img width="556" alt="image" src="https://user-images.githubusercontent.com/100707419/218064886-8bd2bc7f-5fc7-4ec5-8001-a736d39ca972.png">
+    
     + Here the PNG should be 134px * 2 x 60px * 2 = **268px x 120px** large.
 
 #### Compressing PNGs
