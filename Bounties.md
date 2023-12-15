@@ -8,7 +8,7 @@ If you want to:
 * propose a new bounty
 * or if you need help
 
-please reach out to hello@getalby.com or join our [Community Slack Channel](https://bitcoindesign.slack.com/archives/C02591ADXM2) and let us know.
+please reach out to hello@getalby.com or join our #alby channel on [Bitcoin Design discord](https://discord.gg/EdBxB4wd) and let us know.
 
 Before tackling technically more complex bounties please have a look at [our contribution guidelines](https://github.com/getAlby/lightning-browser-extension#-contributing) and make sure to talk to us first so we can support you.\
 Think about creating a concept first. A concept can help to align before any development is done and _time wasted_.
