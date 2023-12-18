@@ -37,7 +37,7 @@ Building a [Liquid Network](https://blockstream.com/liquid/) web wallet that cou
 **Nice to have:**
 - Assets prices displayed in the wallet
 - Assets logos displayed in the wallet
-- Website is a Progressive Web App
+- Wallet is a Progressive Web App
 - Management of [Bitcoin layer 1 on-chain funds as well](https://balls.dev/webbtc/addresses/getAddress/)
 
 Payout: 1.05 mln sats
