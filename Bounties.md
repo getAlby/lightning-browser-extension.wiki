@@ -24,6 +24,22 @@ Think about creating a concept first. A concept can help to align before any dev
 * [Guides and Videos for users](#guides-and-video-guides)
 
 
+## Create a Liquid web wallet
+
+Building a Liquid web wallet that could be used with the Alby Extension. It can be a new wallet or it can be build upon [louisinger's web wallet](https://github.com/louisinger/alby-liquid-wallet), which is open-source. 
+
+**Requirements:**
+- Submitted wallet should be a fully functioning Liquid Network wallet
+- Wallet should allow to manage both bitcoin and tokens issued on Liquid
+- Wallet should bee characterised with smooth UX that can be easily used by a variety of users
+
+**Nice to have:**
+- Assets prices displayed in the wallet
+- Assets logos displayed in the wallet
+- Management of [Bitcoin layer 1 on-chain funds as well](https://balls.dev/webbtc/addresses/getAddress/)
+
+Payout: 1.05 mln sats
+
 ## Create a WebLN boost widget
 
 Description: Extract the makers.bolt.fun voting button (e.g. see the [story page](https://makers.bolt.fun/blog/post/story/99/sign-in-with-lightning) in a reusable widget that can be embedded in to any website. 
