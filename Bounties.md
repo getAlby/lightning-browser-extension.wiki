@@ -14,6 +14,7 @@ Before tackling technically more complex bounties please have a look at [our con
 Think about creating a concept first. A concept can help to align before any development is done and _time wasted_.
 
 ### Currently active bounties
+* [Create a Liquid Network web wallet](https://github.com/getAlby/lightning-browser-extension/wiki/Bounties#create-a-liquid-network-web-wallet)
 * [Create a WebLN boost widget](https://github.com/getAlby/lightning-browser-extension/wiki/Bounties#create-a-webln-boost-widget)
 * [Integrate Lightning payments in a music player](https://github.com/getAlby/lightning-browser-extension/wiki/Bounties#integrate-lightning-payments-in-a-music-player)
 * [Add Value 4 Value to a RSS Reader](https://github.com/getAlby/lightning-browser-extension/wiki/Bounties#add-value-4-value-to-a-rss-reader)
@@ -24,9 +25,9 @@ Think about creating a concept first. A concept can help to align before any dev
 * [Guides and Videos for users](#guides-and-video-guides)
 
 
-## Create a Liquid web wallet
+## Create a Liquid Network web wallet
 
-Building a Liquid web wallet that could be used with the Alby Extension. It can be a new wallet or it can be build upon [louisinger's web wallet](https://github.com/louisinger/alby-liquid-wallet), which is open-source. 
+Building a [Liquid Network](https://blockstream.com/liquid/) web wallet that could be used with the Alby Extension. It can be a new wallet or it can be build upon [louisinger's web wallet](https://github.com/louisinger/alby-liquid-wallet), which is open-source. 
 
 **Requirements:**
 - Submitted wallet should be a fully functioning Liquid Network wallet
