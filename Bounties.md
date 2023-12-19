@@ -107,7 +107,7 @@ Issue: #[476](https://github.com/getAlby/lightning-browser-extension/issues/476)
 
 Payout: 40k sats
 
-**Bounty patrons**: [Einundzwanzig Community](https://einundzwanzig.space/) (40k sat).
+**Bounty patrons**: [Einundzwanzig Community](https://einundzwanzig.space/) (40k sats).
 
 
 ## Contribute to the translation of Alby
@@ -139,7 +139,7 @@ Here are a few ideas:
 
 Payout: 40k sats 
 
-**Bounty patrons**: [Einundzwanzig Community](https://einundzwanzig.space/) (160k sat).
+**Bounty patrons**: [Einundzwanzig Community](https://einundzwanzig.space/) (160k sats).
 
 
 # Contribute to Alby's bounty program
@@ -164,7 +164,7 @@ Description: PeerTube is a free and open-source, decentralized, federated video 
 
 Payout: 400k sats
 
-**Bounty patrons**: [Einundzwanzig Community](https://einundzwanzig.space/) (300k sat) - anonymous (100k sat)
+**Bounty patrons**: [Einundzwanzig Community](https://einundzwanzig.space/) (300k sats) - anonymous (100k sats)
 
 ## Add value4value payments to [podcastindex.org](https://podcastindex.org/)
 
@@ -173,7 +173,7 @@ We could add "boost" buttons to allow users to send payments while listening to 
 
 Payout: 200k sats
 
-**Bounty patrons**: [Einundzwanzig Community](https://einundzwanzig.space/) (100k sat) - anonymous (100k sat)
+**Bounty patrons**: [Einundzwanzig Community](https://einundzwanzig.space/) (100k sats) - anonymous (100k sats)
 
 ### Add tipping support for Reddit profiles
 
@@ -183,7 +183,7 @@ Issue: #[596](https://github.com/getAlby/lightning-browser-extension/issues/596)
 
 Payout: 40k sats
 
-**Bounty patrons**: [Einundzwanzig Community](https://einundzwanzig.space/) (40k sat).
+**Bounty patrons**: [Einundzwanzig Community](https://einundzwanzig.space/) (40k sats).
 
 
 ### Add tipping support for Medium profiles and articles
@@ -192,7 +192,7 @@ Description: "[Medium](https://medium.com/) is a place to write, read, and conne
 
 Payout: 40k sats
 
-**Bounty patrons**: [Einundzwanzig Community](https://einundzwanzig.space/) (40k sat).
+**Bounty patrons**: [Einundzwanzig Community](https://einundzwanzig.space/) (40k sats).
 
 ### Add support to display amounts in fiat currencies
 
@@ -202,4 +202,4 @@ Issue: [#597](https://github.com/getAlby/lightning-browser-extension/issues/597)
 
 Payout: 300k sats
 
-**Bounty patrons**: [Einundzwanzig Community](https://einundzwanzig.space/) (250k sat) - anonymous (50k sat)
+**Bounty patrons**: [Einundzwanzig Community](https://einundzwanzig.space/) (250k sats) - anonymous (50k sats)
