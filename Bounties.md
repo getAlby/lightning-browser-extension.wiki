@@ -40,7 +40,9 @@ Building a [Liquid Network](https://blockstream.com/liquid/) web wallet that cou
 - Wallet is a Progressive Web App
 - Management of [Bitcoin layer 1 on-chain funds as well](https://balls.dev/webbtc/addresses/getAddress/)
 
-Payout: 1.05 mln sats
+Payout: 2.1 mln sats
+
+**Bounty patrons**: Blockstream (1.05 mln sats)
 
 ## Create a WebLN boost widget
 
