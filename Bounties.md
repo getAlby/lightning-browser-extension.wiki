@@ -33,6 +33,7 @@ Building a [Liquid Network](https://blockstream.com/liquid/) web wallet that cou
 - Submitted wallet should be a fully functioning Liquid Network wallet working in a browser
 - Wallet should allow to manage both bitcoin and assets issued on Liquid
 - Wallet should bee characterised with smooth UX that can be easily used by a variety of users
+- Wallet should have a state of the art UI comparable to other web wallets in order to be attractive to users
 
 **Nice to have:**
 - Assets prices displayed in the wallet
