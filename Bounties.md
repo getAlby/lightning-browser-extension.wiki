@@ -27,7 +27,7 @@ Think about creating a concept first. A concept can help to align before any dev
 
 ## Create a Liquid Network web wallet
 
-Building a [Liquid Network](https://blockstream.com/liquid/) web wallet that could be used with the Alby Extension. It can be a new wallet or it can be build upon [louisinger's web wallet](https://github.com/louisinger/alby-liquid-wallet), which is open-source. 
+Building a [Liquid Network](https://blockstream.com/liquid/) web wallet that could be used with the Alby Extension and its [APIs](https://guides.getalby.com/developer-guide/v/alby-browser-extension-apis/window.liquid). It can be a new wallet or it can be build upon [louisinger's web wallet](https://github.com/louisinger/alby-liquid-wallet), which is open-source. 
 
 **Requirements:**
 - Submitted wallet should be a fully functioning Liquid Network wallet working in a browser
