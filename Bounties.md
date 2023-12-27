@@ -73,7 +73,7 @@ Payout: 350k sats
 [Feedbin](https://github.com/feedbin) is a popular hosted and open source RSS reader. Similar to podcast players we can integrate lightning Value 4 Valye payments into an RSS reader. The reader extracts the lightning details (e.g. the keysend information similar to the podcast:value tag) and allows the user to send lightning payments to the author directly from the reader. 
 Integrate WebLN or the Alby OAuth API to make this possible.
 
-Payout: 350k sats
+Payout: 450k sats
 
 ## Support keysend payments for tipping options
 
@@ -81,19 +81,6 @@ Description: Alby allows users to tip creators on various platforms like YouTube
 Additionally to LNURL we should also support keysend payments. Keysend payments are already supported in Alby so the tipping only has to be adjusted to use the node pubkey additionally to a lightning address/lnurl string. 
 
 Issue: [#792](https://github.com/getAlby/lightning-browser-extension/issues/792) 
-
-Payout: 250k sats
-
-**Bounty patrons**: anonymous
-
-## Linux installer for the Alby companion app
-
-Currently worked on. PR: https://github.com/getAlby/alby-installer-linux/pull/4
-
-Description: To connect to nodes behind Tor Alby uses a so called [native companion app](https://github.com/getAlby/alby-companion-rs). For [Windows](https://github.com/getAlby/alby-installer-windows) and for [MacOS](https://github.com/getAlby/alby-installer-macos) we have installers to copy the executable and configure the browser to use the companion app. This is missing for Linux. 
-This is basically a simple app that copies some files and generates a browser specific JSON file.
-
-Issue: ping us if you're interested in working on this.
 
 Payout: 250k sats
 
@@ -204,3 +191,15 @@ Issue: [#597](https://github.com/getAlby/lightning-browser-extension/issues/597)
 Payout: 300k sats
 
 **Bounty patrons**: [Einundzwanzig Community](https://einundzwanzig.space/) (250k sats) - anonymous (50k sats)
+
+
+## Linux installer for the Alby companion app
+
+Currently worked on. PR: https://github.com/getAlby/alby-installer-linux/pull/4
+
+Description: To connect to nodes behind Tor Alby uses a so called [native companion app](https://github.com/getAlby/alby-companion-rs). For [Windows](https://github.com/getAlby/alby-installer-windows) and for [MacOS](https://github.com/getAlby/alby-installer-macos) we have installers to copy the executable and configure the browser to use the companion app. This is missing for Linux. 
+This is basically a simple app that copies some files and generates a browser specific JSON file.
+
+Issue: ping us if you're interested in working on this.
+
+Payout: 250k sats
