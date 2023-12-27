@@ -19,7 +19,6 @@ Think about creating a concept first. A concept can help to align before any dev
 * [Integrate Lightning payments in a music player](https://github.com/getAlby/lightning-browser-extension/wiki/Bounties#integrate-lightning-payments-in-a-music-player)
 * [Add Value 4 Value to a RSS Reader](https://github.com/getAlby/lightning-browser-extension/wiki/Bounties#add-value-4-value-to-a-rss-reader)
 * [Support keysend payments for tipping options](#support-keysend-payments-for-tipping-options)
-* [Linux installer for the Alby companion app](#linux-installer-for-the-alby-companion-app)
 * [Add tipping support on Mastodon instances](#add-tipping-support-for-mastodon-instances)
 * [Developer Guides and Videos](#developer-guides-and-videos)
 * [Guides and Videos for users](#guides-and-video-guides)
