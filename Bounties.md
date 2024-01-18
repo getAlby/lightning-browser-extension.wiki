@@ -42,7 +42,7 @@ Building a [Liquid Network](https://blockstream.com/liquid/) web wallet that cou
 
 Payout: 2.1 mln sats
 
-**Bounty patrons**: Blockstream (1.05 mln sats)
+**Bounty patrons**: [Blockstream](https://blockstream.com/) (1.05 mln sats)
 
 ## Create a WebLN boost widget
 
