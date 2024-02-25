@@ -14,7 +14,6 @@ Before tackling technically more complex bounties please have a look at [our con
 Think about creating a concept first. A concept can help to align before any development is done and _time wasted_.
 
 ### Currently active bounties
-* [Create a Liquid Network web wallet](https://github.com/getAlby/lightning-browser-extension/wiki/Bounties#create-a-liquid-network-web-wallet)
 * [Create a WebLN boost widget](https://github.com/getAlby/lightning-browser-extension/wiki/Bounties#create-a-webln-boost-widget)
 * [Integrate Lightning payments in a music player](https://github.com/getAlby/lightning-browser-extension/wiki/Bounties#integrate-lightning-payments-in-a-music-player)
 * [Add Value 4 Value to a RSS Reader](https://github.com/getAlby/lightning-browser-extension/wiki/Bounties#add-value-4-value-to-a-rss-reader)
