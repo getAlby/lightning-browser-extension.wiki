@@ -24,25 +24,7 @@ Think about creating a concept first. A concept can help to align before any dev
 * [Guides and Videos for users](#guides-and-video-guides)
 
 
-## Create a Liquid Network web wallet
 
-Building a [Liquid Network](https://blockstream.com/liquid/) web wallet that could be used with the Alby Extension and its [APIs](https://guides.getalby.com/developer-guide/v/alby-browser-extension-apis/window.liquid). It can be a new wallet or it can be build upon [louisinger's web wallet](https://github.com/louisinger/alby-liquid-wallet), which is open-source. 
-
-**Requirements:**
-- Submitted wallet should be a fully functioning Liquid Network wallet working in a browser
-- Wallet should allow to manage both bitcoin and assets issued on Liquid
-- Wallet should bee characterised with smooth UX that can be easily used by a variety of users
-- Wallet should have a state of the art UI comparable to other web wallets in order to be attractive to users
-
-**Nice to have:**
-- Assets prices displayed in the wallet
-- Assets logos displayed in the wallet
-- Wallet is a Progressive Web App
-- Management of [Bitcoin layer 1 on-chain funds as well](https://balls.dev/webbtc/addresses/getAddress/)
-
-Payout: 2.1 mln sats
-
-**Bounty patrons**: [Blockstream](https://blockstream.com/) (1.05 mln sats)
 
 ## Create a WebLN boost widget
 
@@ -136,6 +118,26 @@ Payout: 40k sats
 We would appreciate your contribution a lot! 🙏
 
 # Past, claimed bounties
+
+## Create a Liquid Network web wallet
+
+Building a [Liquid Network](https://blockstream.com/liquid/) web wallet that could be used with the Alby Extension and its [APIs](https://guides.getalby.com/developer-guide/v/alby-browser-extension-apis/window.liquid). It can be a new wallet or it can be build upon [louisinger's web wallet](https://github.com/louisinger/alby-liquid-wallet), which is open-source. 
+
+**Requirements:**
+- Submitted wallet should be a fully functioning Liquid Network wallet working in a browser
+- Wallet should allow to manage both bitcoin and assets issued on Liquid
+- Wallet should bee characterised with smooth UX that can be easily used by a variety of users
+- Wallet should have a state of the art UI comparable to other web wallets in order to be attractive to users
+
+**Nice to have:**
+- Assets prices displayed in the wallet
+- Assets logos displayed in the wallet
+- Wallet is a Progressive Web App
+- Management of [Bitcoin layer 1 on-chain funds as well](https://balls.dev/webbtc/addresses/getAddress/)
+
+Payout: 2.1 mln sats
+
+**Bounty patrons**: [Blockstream](https://blockstream.com/) (1.05 mln sats)
 
 ## Value 4 Value web-player with boost and sats streaming option
 
