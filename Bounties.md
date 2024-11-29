@@ -30,7 +30,7 @@ Think about creating a concept first. A concept can help to align before any dev
 Description: Extract the makers.bolt.fun voting button (e.g. see the [story page](https://makers.bolt.fun/blog/post/story/99/sign-in-with-lightning) in a reusable widget that can be embedded in to any website. 
 Similar to [Rene's widget](https://widgets.twentyuno.net/). This can be a Boost button that counts up the longer the user presses the button and then sends sats using WebLN. 
 
-Payout: 75k sats
+Payout: 56k sats
 
 
 ## Integrate Lightning payments in a music player
@@ -45,7 +45,7 @@ Also an option could be to add WebLN to a web player like [amplitudejs](https://
 
 This first needs some research on what is possible, but we're pretty excited about this and you'll get detailed support from the Alby team.
 
-Payout: 350k sats
+Payout: 260k sats
 
 
 ## Add Value 4 Value to a RSS Reader
@@ -53,7 +53,7 @@ Payout: 350k sats
 [Feedbin](https://github.com/feedbin) is a popular hosted and open source RSS reader. Similar to podcast players we can integrate lightning Value 4 Valye payments into an RSS reader. The reader extracts the lightning details (e.g. the keysend information similar to the podcast:value tag) and allows the user to send lightning payments to the author directly from the reader. 
 Integrate WebLN or the Alby OAuth API to make this possible.
 
-Payout: 450k sats
+Payout: 335k sats
 
 ## Support keysend payments for tipping options
 
@@ -62,7 +62,7 @@ Additionally to LNURL we should also support keysend payments. Keysend payments 
 
 Issue: [#792](https://github.com/getAlby/lightning-browser-extension/issues/792) 
 
-Payout: 250k sats
+Payout: 185k sats
 
 **Bounty patrons**: anonymous
 
@@ -73,7 +73,7 @@ Similar to the [tipping feature on Twitter and Vimeo](https://github.com/getAlby
 
 Issue: #[476](https://github.com/getAlby/lightning-browser-extension/issues/476)
 
-Payout: 40k sats
+Payout: 30k sats
 
 **Bounty patrons**: [Einundzwanzig Community](https://einundzwanzig.space/) (40k sats).
 
@@ -84,14 +84,14 @@ Description: Contribute to the translation of Alby into your language. See [here
 
 We pay out this bounty based on the number of strings translated. Please send a screenshot from Weblate of that number with hello@getalby.com. 
 
-Payout: 80k sats for the translation of all strings into one language.
+Payout: 60k sats for the translation of all strings into one language.
 
 ## Developer guides and videos
 Description: Alby has useful tools to integrate bitcoin lightning payments into web and mobile apps. Let's write use case specific guides for developers to make it even easier to get started.  
 This bounty is for any guide contributions of any form. This can be for example written or as a video.
 - How to accept lightning payments for my e-commerce website using an Alby lightning address to request a lightning invoice and [Alby tools](https://github.com/getAlby/alby-tools) to verify payments
 
-Payout: 80k sats 
+Payout: 60k sats 
 
 ## Guides and video guides for users
 
@@ -105,7 +105,7 @@ Here are a few ideas:
 * How do podcasting 2.0 Value 4 Value payments work and how are they set up
 * How to enable Value 4 Value payments for your website
 
-Payout: 40k sats 
+Payout: 30k sats 
 
 **Bounty patrons**: [Einundzwanzig Community](https://einundzwanzig.space/) (160k sats).
 
