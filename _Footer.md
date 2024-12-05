@@ -1,0 +1,1 @@
+https://github.com/getAlby/lightning-browser-extension.wiki.git``
