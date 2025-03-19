@@ -1,3 +1,9 @@
+***
+**This page is being deprecated in favor of our [new bounties page](https://guides.getalby.com/developer-guide/bounties/alby-browser-extension-bounties) where you find all active and successfully claimed bounties.**
+
+***
+
+
 # Active Bounties 🛠 💰
 Alby is offering bounties for the challenges listed below. We have bounties for coding and non-coding related topics.
 Relevant contributions will be reviewed and accepted by active contributors. 
