@@ -51,9 +51,9 @@
 ## ImageOptim
 + if you're on a Mac, you can download [ImageOptim](https://imageoptim.com/mac) to compress PNGs (**lossless**) and JPEGs (slightly lossy).
 + my settings are as follows:
-  1. <img width="1306" height="790" alt="image" src="https://github.com/user-attachments/assets/889d7071-733e-4dc1-b4d1-b132b1640623" />
-  2. <img width="1302" height="776" alt="image" src="https://github.com/user-attachments/assets/b5713457-baf4-4e73-8e69-43a603c9f774" />
-  3. <img width="1314" height="786" alt="image" src="https://github.com/user-attachments/assets/30cd03e1-514f-49e8-ac62-8b1cf1a1d3aa" />
+  1. ![](images/imageoptim-settings-01.png) 
+  2. ![](images/imageoptim-settings-02.png)
+  3. ![](images/imageoptim-settings-03.png)
 
 + JFYI:
   + ImageOptim replaces files that you drag into it. Make sure to only feed it copies or files under git version control so you don't lose the uncompressed originals.
