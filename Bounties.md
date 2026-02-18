@@ -84,14 +84,6 @@ Payout: 30k sats
 **Bounty patrons**: [Einundzwanzig Community](https://einundzwanzig.space/) (40k sats).
 
 
-## Contribute to the translation of Alby
-
-Description: Contribute to the translation of Alby into your language. See [here for details](https://github.com/getAlby/lightning-browser-extension/blob/master/doc/CONTRIBUTION.md#translations) 
-
-We pay out this bounty based on the number of strings translated. Please send a screenshot from Weblate of that number with hello@getalby.com. 
-
-Payout: 60k sats for the translation of all strings into one language.
-
 ## Developer guides and videos
 Description: Alby has useful tools to integrate bitcoin lightning payments into web and mobile apps. Let's write use case specific guides for developers to make it even easier to get started.  
 This bounty is for any guide contributions of any form. This can be for example written or as a video.
