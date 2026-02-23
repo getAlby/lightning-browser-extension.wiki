@@ -1,5 +1,4 @@
 - [[Home]]
-- [[Bounties]]
 - [[Calls]]
 - [[Connector API]]
 - [[Internationalization i18n (Developer Guide)]]
