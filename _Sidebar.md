@@ -1,5 +1,4 @@
 - [[Home]]
-- [[Calls]]
 - [[Connector API]]
 - [[Internationalization i18n (Developer Guide)]]
 - [[Lightning Monetization meta tag]]
